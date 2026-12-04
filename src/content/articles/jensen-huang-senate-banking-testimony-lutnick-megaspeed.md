@@ -2,7 +2,7 @@
 title: "Jensen Huang Agrees to Testify Before Senate Banking Committee, Says Tim Scott"
 description: "Former Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick have agreed to appear before the Senate Banking Committee. Here is what senators want to know and what comes next."
 date: 2026-11-18T20:22:00+05:30
-updated: 2026-11-21T23:28:00+05:30
+updated: 2026-12-04T09:40:00+05:30
 category: tech
 image: /images/united-states-capitol-west-front-washington.jpg
 imageAlt: "The white domed United States Capitol building in Washington seen from the west lawn under a blue sky"
@@ -20,6 +20,10 @@ Former Nvidia chief executive Jensen Huang has agreed to appear before the US Se
 - Separately, Huang will give a closed-door transcribed interview to three House committees on 1 December. An Nvidia lawyer is due to testify on 2 December.
 - Senators want to know why Megaspeed, a Singapore company that bought Nvidia chips, was not put on the US trade blacklist sooner.
 - Democrats take control of Congress in January and have promised broader investigations.
+
+## Update, 4 December: Huang testifies
+
+Jensen Huang testified before the Senate Banking Committee on 3 December. He acknowledged that he believes computers containing Nvidia chips are being smuggled into China, and senators from both parties questioned his credibility over Megaspeed. The committee voted to subpoena Commerce Secretary Howard Lutnick if he does not appear on 17 December. Read our [key takeaways from the hearing](/tech/jensen-huang-senate-hearing-takeaways-smuggling-megaspeed/) and our report on [Senator John Kennedy's questioning of Huang](/tech/jensen-huang-john-kennedy-senate-hearing-exchange/).
 
 ## Update, 21 November: Huang will testify in public
 
