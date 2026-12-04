@@ -2,6 +2,7 @@
 title: "Jensen Huang's Senate Hearing: Key Takeaways on Chip Smuggling, Megaspeed and His Credibility"
 description: "Nvidia CEO Jensen Huang admitted AI chips are likely being smuggled into China and faced bipartisan doubts about his honesty at a Senate Banking hearing. Here are the main takeaways."
 date: 2026-12-04T09:30:00+05:30
+updated: 2026-12-04T23:20:00+05:30
 category: tech
 image: /images/jensen-huang-stanford-2026.jpg
 imageAlt: "Jensen Huang, in glasses and a black leather jacket, signing items in a crowded room as students around him hold up phones to take photos"
@@ -12,6 +13,10 @@ tags: ["Jensen Huang", "Nvidia", "Senate Banking Committee", "Megaspeed", "Expor
 Nvidia chief executive **Jensen Huang** faced more than three hours of hostile questioning from the US Senate Banking Committee on Wednesday, 3 December. Senators from both parties questioned his honesty, pressed him on how Nvidia chips reached China and asked about his relationship with a woman US officials reportedly suspect of being a Chinese spy.
 
 It was Huang's first public testimony since he resigned as CEO on 12 November and was reinstated 11 days later.
+
+## Update, 4 December: Trump responds
+
+President Donald Trump said on Friday that he did not want Nvidia to lose Huang, but that he had told Republicans to question Huang as they saw fit. He said Huang's testimony showed "nothing criminal" and that Congress should wrap up its hearings. In an interview with The New York Times, he also said he could change his mind about Huang after the full hearing process. Trump spoke as he travelled to Arizona for [the groundbreaking of TSMC's chip plant expansion](/tech/trump-tsmc-arizona-groundbreaking-reagan-defense-forum/).
 
 ## Key takeaways
 
