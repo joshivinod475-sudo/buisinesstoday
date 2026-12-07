@@ -1,7 +1,7 @@
 {
   "_help": "Fill in your real details, then rebuild. While name is empty the site keeps the 'Editorial Desk' byline. Once name is filled in, every article is credited to you, /author/<slug>/ is created and /author/editorial-desk/ redirects to it. Replace public/images/author-photo.svg with your photo (or point photo at a .jpg).",
-  "name": "",
-  "slug": "",
+  "name": "James Edvin",
+  "slug": "james-edvin",
   "role": "Founder & Editor",
   "city": "",
   "bio": "",
