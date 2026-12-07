@@ -34,7 +34,7 @@ Several senators have kept their choice private. Reports say some are using the 
 
 ## Van Hollen's case
 
-Van Hollen argues that Democrats need **new leadership** and a more aggressive, populist message. He has said Schumer should not keep the job automatically. Van Hollen raised his national profile in 2025 when he travelled to El Salvador to press for the release of **Kilmar Abrego Garcia**, the Maryland man wrongly deported by the Trump administration. Our report on [Abrego Garcia speaking out from Spain](/world/kilmar-abrego-garcia-speaks-out-spain-after-leaving-us/) covers the later stages of that case.
+Van Hollen argues that Democrats need **new leadership** and a more aggressive, populist message. He has said Schumer should not keep the job automatically. Van Hollen raised his national profile in 2025 when he travelled to El Salvador to press for the release of **Kilmar Abrego Garcia**, the Maryland man wrongly deported by the Trump administration.
 
 Some of Schumer's critics were angered by his handling of a 2025 government funding fight, when he allowed a Republican spending bill to pass the Senate.
 
@@ -46,7 +46,7 @@ Schumer's allies say he **earned another term** by leading the campaign that won
 
 The majority leader controls the Senate floor. That person decides which bills get votes and when, and steers the confirmation of judges and senior officials. With a Republican president in the White House, a Democratic Senate leader will shape the response to the administration's agenda, including spending and tariffs.
 
-The next test comes quickly. Congress faces an **11 December government funding deadline** and other decisions before the new Congress begins, as our report on [the lame-duck session](/economy/congress-lame-duck-december-11-shutdown-deadline-pentagon-farm-bill/) explains. Our earlier analysis of [how the economy shaped the midterms](/economy/us-midterms-economy-inflation-gas-prices-iran-war/) and our report on [Abdul El-Sayed's Senate win in Michigan](/world/abdul-el-sayed-michigan-senate-win-us-midterms-2026/) show the forces behind the new Democratic majority.
+The next test comes quickly. Congress faces an **11 December government funding deadline** and other decisions before the new Congress begins, as our report on [the lame-duck session](/economy/congress-lame-duck-december-11-shutdown-deadline-pentagon-farm-bill/) explains. Our earlier analysis of [how the economy shaped the midterms](/economy/us-midterms-economy-inflation-gas-prices-iran-war/) shows the forces behind the new Democratic majority.
 
 ## What it means for India
 

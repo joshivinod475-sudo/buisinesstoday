@@ -34,7 +34,7 @@ The FBI and NCMEC have linked financial sextortion to a number of suicides among
 
 Platforms can spot and remove fake accounts and patterns of contact, while blockchain analytics firms can trace cryptocurrency payments to the people who receive them. Combining that data with law enforcement powers makes it easier to identify suspects across borders. Meta said it hopes to repeat the joint approach.
 
-This is a separate problem from the **764** networks, which coerce children into self-harm, but both use similar grooming tactics. Our explainer on [the 764 network and its warning signs](/tech/764-network-online-child-exploitation-warning-signs-parents/) has more.
+This is a separate problem from the **764** networks, which coerce children into self-harm, but both use similar grooming tactics.
 
 ## What parents and young people should know
 

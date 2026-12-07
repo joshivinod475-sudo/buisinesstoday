@@ -55,6 +55,5 @@ Those costs are spread thin over 15 years. Over two or three, they can wipe out 
 ## More from the luxury market this week
 
 - [Palm Beach is heading for a record year of $30 million home sales](/property/us-luxury-homes-palm-beach-record-sales/)
-- [A 300-square-foot home on a 60-foot tower is for sale for $1.2 million](/property/georgia-watchtower-home-river-forest-lookout/)
 
 *This article is general information and not investment advice. It draws on reporting by The Wall Street Journal, ESPN, Athlon Sports and Fox Business. Details of the property that we could not confirm have been omitted.*

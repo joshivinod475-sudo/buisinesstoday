@@ -96,6 +96,6 @@ Tools for generating convincing fake faces and video are now cheap. That has mov
 
 This is why the current NIST guidance asks for detection of virtual cameras and emulators, analysis of media for signs of manipulation, and unpredictable prompts during live sessions. When assessing a vendor, ask how often its detection is updated and whether it has been tested by an independent team trying to break it.
 
-The same shift is affecting ordinary users, as scams built on cloned voices and faces spread. Our report on [how to check whether an unfamiliar piece of software is real](/tech/dh58goh9-7-software-does-not-exist/) covers the basic habits that still work.
+The same shift is affecting ordinary users, as scams built on cloned voices and faces spread.
 
 *This article is general information and not legal or compliance advice. Regulated businesses should rely on the current text of the applicable rules and on qualified advisers. It draws on NIST Special Publication 800-63A and on publicly available descriptions of ISO/IEC 30107-3 and the Reserve Bank of India's KYC framework.*

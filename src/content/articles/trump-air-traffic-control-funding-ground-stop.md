@@ -52,7 +52,7 @@ Three things complicate the request.
 
 **The blame is shared.** Trump has pointed at Biden. Duffy has pointed at decades of neglect, at the contractor and at Congress. Democrats have criticised him for blaming lawmakers who approved $12.5 billion only last year.
 
-**Congress is about to change hands.** Democrats won majorities in both chambers in this month's elections and take over in January, as we explained in our report on [what a Democratic Congress means](/world/abdul-el-sayed-michigan-senate-win-us-midterms-2026/). Any large spending bill will then need their agreement, and they are likely to attach conditions and hold hearings.
+**Congress is about to change hands.** Democrats won majorities in both chambers in this month's elections and take over in January, as our analysis of [how the economy shaped the midterms](/economy/us-midterms-economy-inflation-gas-prices-iran-war/) explains. Any large spending bill will then need their agreement, and they are likely to attach conditions and hold hearings.
 
 There is common ground. Neither party disputes that the system is old, and a nationwide shutdown shortly before the Thanksgiving holiday is the kind of event that tends to move money through Congress.
 

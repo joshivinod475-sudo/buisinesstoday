@@ -61,7 +61,7 @@ The schedule comes from the Associated Press and other US reports. Exact timings
 
 ## Why he is going now
 
-Trump's Republicans lost their majorities in this month's midterm elections, as we explained in our report on [what a Democratic Congress means](/world/abdul-el-sayed-michigan-senate-win-us-midterms-2026/). AP reported that his tariffs and the war with Iran had hurt him with voters. The past week added a nationwide shutdown of US flights and the resignation of Nvidia's chief executive in a scandal touching on China.
+Trump's Republicans lost their majorities in this month's midterm elections, as our analysis of [how the economy shaped the midterms](/economy/us-midterms-economy-inflation-gas-prices-iran-war/) explains. AP reported that his tariffs and the war with Iran had hurt him with voters. The past week added a nationwide shutdown of US flights and the resignation of Nvidia's chief executive in a scandal touching on China.
 
 Presidents in this position often look abroad. "Get on an airplane and go international," was how Kurt Campbell, a former deputy secretary of state under President Biden who now chairs The Asia Group, described the instinct to AP. Barack Obama went to Beijing days after his party lost the Senate in 2014. George W. Bush attended APEC in Vietnam after losing Congress in 2006.
 

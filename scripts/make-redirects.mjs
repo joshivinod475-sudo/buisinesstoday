@@ -30,7 +30,14 @@ for (const file of files) {
   rules.push(`RewriteRule ^articles/${slug}/?$ /${mainSlug(category)}/${slug}/ [L,R=301]`);
 }
 
+// Articles removed on purpose (off-topic or thin) answer 410 Gone at both their
+// old /articles/ address and their category address, so Google drops them quickly.
+const removed = JSON.parse(await readFile('src/data/removed-articles.json', 'utf8'));
+for (const { slug, path: top } of removed) {
+  rules.push(`RewriteRule ^(articles|${top})/${slug}/?$ - [G,L]`);
+}
+
 const htaccess = await readFile(HTACCESS, 'utf8');
 if (!htaccess.includes(MARKER)) throw new Error(`${HTACCESS} has no "${MARKER}" line`);
 await writeFile(HTACCESS, htaccess.replace(MARKER, `${MARKER}\n${rules.join('\n')}`));
-console.log(`redirects: ${rules.length} old article address(es) redirected`);
+console.log(`redirects: ${rules.length - removed.length} old article address(es) redirected, ${removed.length} removed article(s) answer 410`);

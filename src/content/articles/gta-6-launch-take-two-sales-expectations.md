@@ -23,7 +23,7 @@ For Take-Two Interactive, the US company that owns the game's maker, Rockstar Ga
 - **30 frames per second.** The game runs at 30 fps on every console, including the PS5 Pro, with no 60 fps performance mode, a point of criticism among players.
 - **Bugs and outages.** Players reported glitches such as characters falling through the map, and a PlayStation Network outage hit some users on launch night.
 - **Mixed technical reviews.** Critics praised the scale and detail of Vice City but noted technical problems.
-- **A cultural event.** Some employers, including Logitech, gave staff a paid day off, and celebrity-hosted radio stations, including [Bad Bunny's Cocoteo FM](/tech/gta-6-radio-stations-bad-bunny-cocoteo-fm/), drew wide attention.
+- **A cultural event.** Some employers, including Logitech, gave staff a paid day off, and celebrity-hosted radio stations, including Bad Bunny's Cocoteo FM, drew wide attention.
 
 ## Update, 18 November: the day-off question
 

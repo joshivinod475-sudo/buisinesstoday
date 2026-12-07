@@ -35,7 +35,7 @@ US health officials under Health Secretary Robert F. Kennedy Jr. have also been 
 
 ## What it means for patients
 
-For now, nothing changes for people who have been vaccinated or who plan to get a vaccine. The review concerns how manufacturers test products and what the FDA requires before batches reach the market. Patients with questions about vaccines should speak to their doctor. Our guide on [which vaccines grandparents may need before meeting a newborn](/healthcare/vaccines-for-grandparents-before-meeting-newborn/) explains how vaccine recommendations are made.
+For now, nothing changes for people who have been vaccinated or who plan to get a vaccine. The review concerns how manufacturers test products and what the FDA requires before batches reach the market. Patients with questions about vaccines should speak to their doctor.
 
 ## The India angle
 

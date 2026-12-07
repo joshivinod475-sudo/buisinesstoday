@@ -75,7 +75,6 @@ The gap inside one county makes the point. The median house in the town of Palm 
 ## More from the luxury market this week
 
 - [Kevin Durant lists his Arizona home for $13.9 million](/property/kevin-durant-lists-arizona-home-paradise-valley/)
-- [A home on a 60-foot tower is for sale in Georgia for $1.2 million](/property/georgia-watchtower-home-river-forest-lookout/)
 - [Why wealthy parents are building homes to bring adult children back](/property/wealthy-parents-family-compound-homes-adult-children/)
 
 *This article is general information and not investment, tax or legal advice. It draws on market reports from Corcoran and the Miami Association of Realtors, data compiled by Manhattan Miami, and reporting by Buying Power and The Wall Street Journal. Figures from estate agents and listings have not been independently audited.*

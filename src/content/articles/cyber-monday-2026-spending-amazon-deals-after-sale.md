@@ -35,7 +35,6 @@ Amazon has also extended its holiday returns window. Items bought on Amazon.com 
 4. **Compare model numbers.** Some products sold during big sales are cheaper versions with fewer features.
 5. **Beware of scams.** Fake delivery texts, lookalike shopping sites and "too good to be true" offers spike during the holidays. Our report on [fake video-call scams](/tech/facestealer-fake-video-call-scam-fbi-warning/) explains how fraudsters exploit trust.
 
-For a closer look at one product category, see our report on [reMarkable's Black Friday deals](/tech/remarkable-black-friday-2026-deals-paper-pro/).
 
 ## What the spending says about the US economy
 

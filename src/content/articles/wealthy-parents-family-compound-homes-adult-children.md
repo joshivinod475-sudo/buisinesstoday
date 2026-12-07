@@ -70,6 +70,5 @@ And one caution. A large home is an expensive asset to maintain and a hard one t
 ## More from the luxury market this week
 
 - [Palm Beach is heading for a record year of $30 million home sales](/property/us-luxury-homes-palm-beach-record-sales/)
-- [A home on a 60-foot tower is for sale for $1.2 million](/property/georgia-watchtower-home-river-forest-lookout/)
 
 *This article is general information and not financial advice. It draws on reporting by The Wall Street Journal, Fox Business and Business of Home, and on surveys by the National Association of Realtors, FinanceBuzz, Savings.com and AARP as reported by GOBankingRates.*

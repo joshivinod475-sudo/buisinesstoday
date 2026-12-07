@@ -69,7 +69,7 @@ India's [National Education Policy 2020](https://www.education.gov.in/sites/uplo
 
 For edtech businesses, the opportunity is large, but the sector has been through a difficult correction since the pandemic boom. Products that save teachers time and fit real classroom constraints are more likely to succeed than flashy tools.
 
-AI is reshaping research as well as teaching. An AI model recently produced a notable result in pure mathematics, as we explained in our report on [Claude and the Riemann hypothesis](/tech/claude-riemann-hypothesis-ai-math-result-explained/). In higher education, AI also raises integrity questions, which we covered in our guide to [assignment help and the UK's essay mill law](/world/assignment-help-uk-essay-mills-law-students/).
+AI is reshaping research as well as teaching. An AI model recently produced a notable result in pure mathematics, as we explained in our report on [Claude and the Riemann hypothesis](/tech/claude-riemann-hypothesis-ai-math-result-explained/).
 
 ## Frequently asked questions
 

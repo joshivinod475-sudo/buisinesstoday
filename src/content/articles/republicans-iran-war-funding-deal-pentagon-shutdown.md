@@ -33,7 +33,7 @@ The war with Iran has pushed up oil and fuel prices this year, feeding inflation
 
 ## What it means for India
 
-India imports most of its crude oil, much of it through the **Strait of Hormuz**, where US forces are enforcing a blockade on Iran. Higher oil prices widen India's import bill, weaken the rupee and push up inflation. Millions of Indians work in Gulf countries, and their safety and remittances depend on stability in the region. Our report on [the US F-16 downed by friendly fire near Hormuz](/world/us-f16-friendly-fire-strait-of-hormuz/) shows how dangerous the waterway remains.
+India imports most of its crude oil, much of it through the **Strait of Hormuz**, where US forces are enforcing a blockade on Iran. Higher oil prices widen India's import bill, weaken the rupee and push up inflation. Millions of Indians work in Gulf countries, and their safety and remittances depend on stability in the region.
 
 ## Frequently asked questions
 

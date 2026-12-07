@@ -58,7 +58,7 @@ More testing is not always better. Extensive "deep" blood panels and full-body s
 2. **Check whether a device or app is regulated** for the claim it makes.
 3. **Share data selectively.** Read privacy settings and policies.
 4. **Look for trends, not single readings.** One bad night's sleep score means little.
-5. **Keep up with proven basics.** Recommended screening, vaccinations, blood pressure checks and lifestyle changes still do most of the work. Our guide to [habits in your 30s for better health in your 70s](/healthcare/habits-in-your-30s-for-better-health-in-your-70s/) covers them.
+5. **Keep up with proven basics.** Recommended screening, vaccinations, blood pressure checks and lifestyle changes still do most of the work.
 
 ## The Indian context
 

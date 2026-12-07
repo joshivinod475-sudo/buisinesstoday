@@ -58,6 +58,6 @@ India's demographic advantage, a large working-age population, only pays off if 
 2. **Do not treat all absence the same.** Anxiety, disability, family duties and lack of interest need different responses.
 3. **Build bridges to work.** Apprenticeships and vocational routes keep young people attached to the labour market.
 
-The wider question of where the jobs will come from, as AI changes entry-level work, is the subject of our report on [AI and jobless growth](/economy/ai-boom-final-stages-anthropic-ipo-jobless-growth/). For anyone worried about a young person's mental health, see our guide to [warning signs and how to get help](/healthcare/mental-health-warning-signs-how-to-get-help/).
+The wider question of where the jobs will come from, as AI changes entry-level work, is the subject of our report on [AI and jobless growth](/economy/ai-boom-final-stages-anthropic-ipo-jobless-growth/).
 
 *This article draws on reporting by BBC News and on official absence statistics for England and research by the Centre for Social Justice cited there. The Milburn review had not been published at the time of writing. Indian figures are from government surveys and vary by year and definition.*

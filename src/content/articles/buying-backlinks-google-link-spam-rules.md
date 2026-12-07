@@ -97,6 +97,5 @@ For a firm with a small marketing budget, the cheap package is tempting precisel
 
 Founders [raising money for a young business](/smes/how-startups-raise-money/) should also know that investors and acquirers check where a company's web traffic comes from. Traffic built on purchased links is a liability in that conversation.
 
-It also helps to recognise how much low-quality web content is produced only to catch search traffic, as our report on [a piece of software that does not appear to exist](/tech/dh58goh9-7-software-does-not-exist/) shows.
 
 *This article is general information and not professional marketing advice. It is based on Google's published spam policies and Search Central documentation, checked on 15 November 2026. Search engines change their systems regularly, so check the current guidance before making decisions.*

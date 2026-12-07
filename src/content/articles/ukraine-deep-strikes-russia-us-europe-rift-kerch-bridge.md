@@ -46,6 +46,5 @@ On Tuesday, Ukrainian President Volodymyr Zelenskyy praised an "unprecedented op
 
 **The Shenzhen meeting.** Trump, Putin and Xi are due to meet on Thursday on the sidelines of the APEC summit, with the Ukraine war on the agenda. We set out what is at stake in our report on [Trump's Asia trip and the meeting with Xi and Putin](/world/trump-asia-trip-quad-apec-xi-putin/).
 
-For more on the human side of the war, see our report on [Governor Newsom's visit to Ukraine](/world/newsom-ukraine-visit-california-medical-aid-lviv/).
 
 *This article is based on officials' public remarks reported by CNBC and other outlets. Claims about the military effects of the strikes come from the governments involved and have not been independently verified.*

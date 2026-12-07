@@ -38,7 +38,6 @@ Supporters say the rules make roads safer. Trucking groups and immigrant advocat
 
 Indian-origin drivers, especially from **Punjab**, make up a significant share of US long-haul truckers, many working as owner-operators or for Indian-run trucking companies. Stricter licence checks, English tests and immigration enforcement affect drivers' jobs and these businesses. Families in Punjab who depend on money sent home could also feel the impact. Indian nationals in the US should make sure their immigration status and licence are valid and keep documents up to date.
 
-For other recent US immigration enforcement figures, see our report on [ICE's claim of nearly 139,000 arrests of people with drunk-driving records](/world/ice-139000-dui-arrests-immigrants-dhs-claim/). Indian travellers who drive abroad should also check local rules, as our guide to [renting a car in Dubai](/world/renting-car-dubai-indian-tourists-rules-costs/) explains.
 
 ## Frequently asked questions
 
