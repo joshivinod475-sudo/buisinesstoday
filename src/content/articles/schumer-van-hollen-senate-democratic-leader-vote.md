@@ -2,6 +2,7 @@
 title: "Schumer vs Van Hollen: Senate Democrats Vote on Who Leads Their New Majority"
 description: "Chuck Schumer faces Chris Van Hollen in the first contested Senate Democratic leadership election in decades. Here is how the secret vote works, what each side argues and why it matters."
 date: 2026-12-01T20:00:00+05:30
+updated: 2026-12-07T09:45:00+05:30
 category: world
 image: /images/russell-senate-office-building-sunset.jpg
 imageAlt: "The white marble Russell Senate Office Building in Washington lit by golden evening sunlight, with an American flag on its roof and a clear blue sky"
@@ -13,7 +14,9 @@ Senate Democrats are meeting behind closed doors in Washington on Tuesday, 1 Dec
 
 The winner is expected to become **Senate majority leader** in January, after Democrats won control of the chamber in November's midterm elections.
 
-At the time of writing, the result had not been announced. This article will be updated.
+## Update, 7 December: Schumer wins, then announces retirement
+
+Schumer won the vote, defeating Van Hollen **38–12** in the secret ballot on 1 December, according to multiple reports. Four senators backed neither candidate. On 6 December, Schumer announced that he will **retire in 2028** and not seek re-election. Read our report on [Schumer's retirement announcement](/world/chuck-schumer-to-retire-2028/).
 
 ## Key points
 
