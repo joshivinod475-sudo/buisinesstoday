@@ -11,7 +11,7 @@ export const SITE = {
   description:
     'Buisinesstoday covers world business news, the economy, markets and finance, technology and AI, SMEs and startups, and real estate with clear, independent reporting.',
   url: 'https://buisinesstoday.com',
-  email: 'aman.etherial1995@gmail.com',
+  email: 'contact@buisinesstoday.com',
   locale: 'en-IN',
   language: 'en',
   timeZone: 'Asia/Kolkata',

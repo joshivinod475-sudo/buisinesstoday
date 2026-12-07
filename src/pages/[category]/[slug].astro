@@ -2,7 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import SideStory from '../../components/SideStory.astro';
-import { SITE, BYLINE } from '../../site.config';
+import { SITE, BYLINE, AUTHOR } from '../../site.config';
 import { getCategory, topOf, colorOf, categoryUrl } from '../../lib/categories';
 import { getArticles, formatDate, isoDate, readingTime, wordCount, lastModified, authorUrl, type Article } from '../../lib/articles';
 import { img, srcset, abs, schemaImages } from '../../lib/images';
@@ -103,7 +103,7 @@ const jsonLd = [
 
         {author === BYLINE.name && (
           <div class="author-box">
-            <img src={BYLINE.photo} width="64" height="64" alt={BYLINE.person ? `Photo of ${BYLINE.name}` : ''} loading="lazy" decoding="async" />
+            <img src={BYLINE.photo} width="64" height="64" alt={BYLINE.person ? `${BYLINE.name}, ${AUTHOR.role} of ${SITE.name}` : ''} loading="lazy" decoding="async" />
             <div>
               <p class="author-name"><a href={byUrl} rel="author">{BYLINE.name}</a></p>
               <p class="author-role">{BYLINE.role}</p>

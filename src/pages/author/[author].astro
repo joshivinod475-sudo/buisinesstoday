@@ -39,7 +39,7 @@ const jsonLd = BYLINE.person
 <Base title={BYLINE.name} description={description} jsonLd={jsonLd}>
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>{BYLINE.name}</span></nav>
   <div class="author-box author-page">
-    <img src={BYLINE.photo} width="96" height="96" alt={BYLINE.person ? `Photo of ${BYLINE.name}` : ''} />
+    <img src={BYLINE.photo} width="96" height="96" alt={BYLINE.person ? `${BYLINE.name}, ${AUTHOR.role} of ${SITE.name}` : ''} />
     <div>
       <h1>{BYLINE.name}</h1>
       <p class="author-role">{BYLINE.role}</p>
