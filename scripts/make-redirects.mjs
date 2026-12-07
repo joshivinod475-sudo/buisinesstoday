@@ -39,8 +39,11 @@ for (const { slug, path: top } of removed) {
 
 // Once a real author is set in src/data/author.json, the old desk byline page points to them.
 const author = JSON.parse(await readFile('src/data/author.json', 'utf8'));
-if (author.name?.trim() && author.slug?.trim() && author.slug !== 'editorial-desk') {
-  rules.push(`RewriteRule ^author/editorial-desk/?$ /author/${author.slug}/ [L,R=301]`);
+if (author.name?.trim() && author.slug?.trim()) {
+  // Earlier byline pages (the desk, and any author slug used before) point to the current one.
+  for (const old of new Set(['editorial-desk', ...(author.previousSlugs ?? [])])) {
+    if (old !== author.slug) rules.push(`RewriteRule ^author/${old}/?$ /author/${author.slug}/ [L,R=301]`);
+  }
 }
 
 const htaccess = await readFile(HTACCESS, 'utf8');

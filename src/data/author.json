@@ -1,10 +1,14 @@
 {
   "_help": "Fill in your real details, then rebuild. While name is empty the site keeps the 'Editorial Desk' byline. Once name is filled in, every article is credited to you, /author/<slug>/ is created and /author/editorial-desk/ redirects to it. Replace public/images/author-photo.svg with your photo (or point photo at a .jpg).",
-  "name": "James Edvin",
-  "slug": "james-edvin",
+  "name": "Aman Sharma",
+  "slug": "aman-sharma",
   "role": "Founder & Editor",
   "city": "",
-  "bio": "James Edvin founded Buisinesstoday in 2026 to explain business, markets and personal-finance news in plain language for readers in India. As editor, James chooses the stories the site covers, checks each one against primary sources such as regulators, company filings and official data, and corrects errors when readers point them out.",
-  "linkedin": "",
-  "photo": "/images/author-photo.svg"
+  "bio": "Aman Sharma founded Buisinesstoday in 2026 to explain business, markets and personal-finance news in plain language for readers in India. As editor, Aman chooses the stories the site covers, checks each one against primary sources such as regulators, company filings and official data, and corrects errors when readers point them out.",
+  "linkedin": "https://www.linkedin.com/in/top-seo-provider/",
+  "photo": "/images/author-photo.svg",
+  "previousSlugs": [
+    "editorial-desk",
+    "james-edvin"
+  ]
 }
