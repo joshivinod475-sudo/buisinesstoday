@@ -9,7 +9,7 @@ imageCredit: "The US Food and Drug Administration's White Oak campus in Silver S
 tags: ["FDA", "mRNA Vaccines", "COVID-19 Vaccines", "Vaccine Regulation", "Moderna", "Public Health"]
 ---
 
-The US **Food and Drug Administration (FDA)** says it will review how it checks the quality and safety of vaccines made with new technologies, starting with **mRNA COVID-19 vaccines**. The agency announced the review on 2 December.
+The US **[Food and Drug Administration](https://www.fda.gov/news-events/fda-newsroom/press-announcements) (FDA)** says it will review how it checks the quality and safety of vaccines made with new technologies, starting with **mRNA COVID-19 vaccines**. The agency announced the review on 2 December.
 
 One of the main changes under consideration is to treat products differently depending on who receives them.
 
@@ -41,7 +41,7 @@ For now, nothing changes for people who have been vaccinated or who plan to get 
 
 India's drug regulator, the **Central Drugs Standard Control Organisation (CDSCO)**, approved its first home-grown mRNA COVID-19 vaccine, developed by Pune-based Gennova Biopharmaceuticals, for emergency use in 2022. Indian vaccine makers that export to the US, or plan mRNA products of their own, will watch the FDA's new testing standards closely, as US rules often influence regulators elsewhere.
 
-For another recent FDA safety review, see our report on [the FDA's warning about GLP-1 drugs and vision loss](/healthcare/fda-glp1-vision-loss-naion-warning/).
+For more on drugmakers and regulation, see our report on [Novartis raising its peak sales forecast](/healthcare/novartis-capital-markets-day-2026-peak-sales-outlook/).
 
 ## Frequently asked questions
 

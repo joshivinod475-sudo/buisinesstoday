@@ -20,7 +20,7 @@ The case is one of the sharpest clashes yet between US states and prediction mar
 - Utah's Attorney General Derek Brown had filed **14 criminal counts**, 13 of them felonies, against co-founders **Tarek Mansour** and **Luana Lopes Lara**.
 - The charges were dropped on 24 November. The Attorney General's office said they would return if Kalshi does.
 - There was no settlement, according to sources cited by CNN.
-- A civil lawsuit by Utah, and a separate federal lawsuit by the **Commodity Futures Trading Commission** against Utah, continue.
+- A civil lawsuit by Utah, and a separate federal lawsuit by the **[Commodity Futures Trading Commission](https://www.cftc.gov/PressRoom)** against Utah, continue.
 
 ## What happened
 
@@ -50,7 +50,7 @@ Prediction markets have grown rapidly, attracting large investments and partners
 
 ## The Indian context
 
-In India, online real-money gaming was banned under the Promotion and Regulation of Online Gaming Act, 2025. Betting and gambling are largely prohibited or regulated by states, and SEBI does not permit event-based derivatives of the kind Kalshi offers. Indian users should be wary of offshore platforms offering bets on events, which operate outside Indian law and offer little protection.
+In India, online real-money gaming was banned under the Promotion and Regulation of Online Gaming Act, 2025. Betting and gambling are largely prohibited or regulated by states, and [SEBI](https://www.sebi.gov.in/) does not permit event-based derivatives of the kind Kalshi offers. Indian users should be wary of offshore platforms offering bets on events, which operate outside Indian law and offer little protection.
 
 ## Frequently asked questions
 

@@ -9,7 +9,7 @@ imageCredit: "The Eccles Building, headquarters of the Federal Reserve Board, in
 tags: ["Federal Reserve", "Lisa Cook", "Central Bank Independence", "Donald Trump", "Supreme Court", "Interest Rates"]
 ---
 
-Federal Reserve Governor Lisa Cook's lawyer has signalled that she will not attend a hearing set up by a White House committee that is considering whether President Donald Trump can remove her, according to CNBC and USA Today.
+[Federal Reserve](https://www.federalreserve.gov/newsevents.htm) Governor Lisa Cook's lawyer has signalled that she will not attend a hearing set up by a White House committee that is considering whether President Donald Trump can remove her, according to CNBC and USA Today.
 
 The hearing has been scheduled for 14 December. It would be closed to the public, with a transcript published afterwards.
 

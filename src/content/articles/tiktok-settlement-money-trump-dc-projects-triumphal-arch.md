@@ -11,11 +11,11 @@ tags: ["TikTok", "ByteDance", "Settlement", "Donald Trump", "Children's Privacy"
 
 The Trump administration is using money from legal settlements, including a **TikTok** case over **children's privacy**, to fund President Donald Trump's construction projects in Washington, according to news reports and officials.
 
-The Washington Post reported that **$300 million** paid by TikTok will go towards Trump's planned **triumphal arch** and other projects, according to CNN.
+The Washington Post reported that **$300 million** paid by TikTok will go towards Trump's planned **triumphal arch** and other projects, according to [CNN](https://edition.cnn.com/2026/12/06/politics/white-house-tiktok-settlement-trump-renovation-projects).
 
 ## Key points
 
-- TikTok and its parent company, **ByteDance**, agreed in August to pay **$400 million** to settle a Justice Department lawsuit over alleged violations of children's online privacy law. Reports said $300 million would be paid immediately and $100 million later.
+- TikTok and its parent company, **ByteDance**, agreed in August to pay **$400 million** to settle a [Justice Department](https://www.justice.gov/news) lawsuit over alleged violations of children's online privacy law. Reports said $300 million would be paid immediately and $100 million later.
 - The **Justice Department** did not confirm the money was going to the arch, but said: "This is not the first settlement that has resulted in a public gift to DC beautification projects."
 - A White House official said the use of the funds was "thoroughly vetted and found to be legal" by the DOJ.
 - Trump has promised his projects, including a large **White House ballroom**, will come at "zero cost to the American taxpayer".
@@ -23,7 +23,7 @@ The Washington Post reported that **$300 million** paid by TikTok will go toward
 
 ## Why critics object
 
-Settlements in consumer protection cases often compensate victims or fund measures to prevent future harm. Critics argue that money from a case about children's privacy should help children or strengthen online safety, not pay for monuments. When the settlement was first reported in May, ABC News noted that the plan departed from the usual practice. Supporters of the administration say the arrangement is legal and spares taxpayers.
+Settlements in consumer protection cases often compensate victims or fund measures to prevent future harm. Critics argue that money from a case about children's privacy should help children or strengthen online safety, not pay for monuments. When the settlement was first reported in May, [ABC News](https://www.goodmorningamerica.com/news/story/trump-administration-eyeing-400m-settlement-tiktok-dc-beautification-132707914) noted that the plan departed from the usual practice. Supporters of the administration say the arrangement is legal and spares taxpayers.
 
 ## The projects
 

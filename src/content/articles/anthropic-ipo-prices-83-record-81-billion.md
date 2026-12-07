@@ -59,7 +59,7 @@ Indian investors can buy US shares through the Liberalised Remittance Scheme, wh
 
 - **Valuation.** At around $1.5 trillion, the price assumes years of very fast growth.
 - **Bubble warnings.** Former SEC chair Gary Gensler told CNN this week that AI is "already a bubble" likely to cause a recession before 2028. We cover his argument in [our report on Gensler's warning](/economy/gensler-ai-bubble-recession-warning/). Investor Steve Eisman said the IPO was "not important anymore" to the wider market.
-- **Rates.** US Treasury yields are above 5% and the Federal Reserve is expected to [raise interest rates in December](/markets/treasury-yields-fed-rate-hike-december-ai-inflation/), which tends to weigh on expensive growth stocks.
+- **Rates.** US Treasury yields are above 5% and the [Federal Reserve](https://www.federalreserve.gov/newsevents.htm) is expected to [raise interest rates in December](/markets/treasury-yields-fed-rate-hike-december-ai-inflation/), which tends to weigh on expensive growth stocks.
 - **Control.** Anthropic's founders hold shares with extra voting rights, so public shareholders have limited say.
 
 For the background to the listing and the wider economy, see our report on [whether the AI boom is in its final stages](/economy/ai-boom-final-stages-anthropic-ipo-jobless-growth/).

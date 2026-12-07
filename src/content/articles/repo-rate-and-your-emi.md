@@ -7,7 +7,7 @@ image: /images/laptop-on-cafe-table.jpg
 imageAlt: "A hand typing on a MacBook Pro laptop showing a web page about increasing revenue, on a wooden café table beside a glass of iced tea, a smartphone and a notebook"
 ---
 
-Every couple of months, the Reserve Bank of India (RBI) announces whether it is changing the **repo rate**. The announcement makes headlines because it reaches all the way into your monthly budget, through the EMI on your home or car loan.
+Every couple of months, the [Reserve Bank of India](https://www.rbi.org.in/) (RBI) announces whether it is changing the **repo rate**. The announcement makes headlines because it reaches all the way into your monthly budget, through the EMI on your home or car loan.
 
 ## The repo rate in one sentence
 

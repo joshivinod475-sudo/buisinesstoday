@@ -1,0 +1,12 @@
+---
+// Shown (with HTTP status 410 Gone) for articles that were removed on purpose.
+// Apache serves it through "ErrorDocument 410" in public/.htaccess.
+import Base from '../layouts/Base.astro';
+---
+<Base title="This story has been removed" noindex>
+  <div class="page" style="text-align:center;padding:40px 0">
+    <h1>This story has been removed</h1>
+    <p style="color:var(--ink-2)">We have permanently removed this page because it no longer fits what we cover: business, markets, the economy and money.</p>
+    <p><a href="/" style="color:var(--link);font-weight:600">← Read the latest business news</a></p>
+  </div>
+</Base>

@@ -19,7 +19,7 @@ That choice matters more than it looks. It decides how much you pay in fees ever
 - An index fund is a type of mutual fund that tracks an index such as the Nifty 50 or Sensex. It does not try to beat the market.
 - Most other equity mutual funds are actively managed and charge higher fees for stock-picking.
 - Over 10 years to December 2025, roughly three in four active large-cap funds in India trailed their benchmark, according to S&P Dow Jones Indices' SPIVA India scorecard.
-- From 1 April 2026, SEBI's cap on the base expense ratio for index funds and ETFs is 0.90%. Many direct-plan index funds charge far less.
+- From 1 April 2026, [SEBI](https://www.sebi.gov.in/)'s cap on the base expense ratio for index funds and ETFs is 0.90%. Many direct-plan index funds charge far less.
 - Tax treatment is the same for both: equity index funds and active equity funds are taxed as equity funds.
 
 ## What is a mutual fund?

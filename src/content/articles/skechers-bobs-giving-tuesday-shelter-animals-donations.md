@@ -47,7 +47,7 @@ But cause marketing has limits. Critics say some campaigns are designed more to 
 
 In India, companies above certain size thresholds must spend **2% of their average net profit** on corporate social responsibility under Section 135 of the Companies Act, 2013. Animal welfare is one of the permitted activities. Brands in India also run cause-linked campaigns during festivals. The same questions apply: how much goes to the cause, and who checks it?
 
-For more on how brands use marketing and media to reach customers, see our explainer on [Google's rules on buying backlinks](/marketing/buying-backlinks-google-link-spam-rules/).
+Brands also use colour and design trends to reach shoppers, as our report on [Pantone's Colour of the Year for 2027](/marketing/pantone-color-of-the-year-2027-aqua-splash/) shows.
 
 ## Frequently asked questions
 

@@ -43,7 +43,7 @@ On Earth, AI data centres need vast amounts of electricity and water for cooling
 
 ## Why Google is doing this
 
-AI companies are struggling to find enough electricity. The International Energy Agency expects [data centre electricity demand to roughly double by 2030](/world/data-centre-electricity-demand-iea-2030-grids/), and local opposition to new data centres is growing, including proposals to [tax them more heavily](/economy/ai-data-centre-tax-debate-trump-democrats/). Space-based computing is a long-term bet that sidesteps some of these limits.
+AI companies are struggling to find enough electricity. The [International Energy Agency](https://www.iea.org/) expects [data centre electricity demand to roughly double by 2030](/world/data-centre-electricity-demand-iea-2030-grids/), and local opposition to new data centres is growing, including proposals to [tax them more heavily](/economy/ai-data-centre-tax-debate-trump-democrats/). Space-based computing is a long-term bet that sidesteps some of these limits.
 
 Google is not alone. SpaceX, which has its own giant [Starship rocket](/tech/spacex-starship-flight-15-first-catch-from-orbit/), and several startups have discussed orbital data centres. For Blue Origin, the contract is a high-profile commercial customer for New Glenn as it competes with SpaceX.
 

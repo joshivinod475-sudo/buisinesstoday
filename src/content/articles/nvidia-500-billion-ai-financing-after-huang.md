@@ -70,7 +70,7 @@ One credit investor put the logic simply. "As long as they keep producing comput
 - **Interest rates.** Borrowing costs are rising, which reduces appetite for new deals.
 - **Politics.** Democrats, who take control of Congress in January, have been critical of the pace of data-centre construction.
 
-The head of the International Monetary Fund added a fourth this week, warning that [circular financing in AI has passed $1 trillion](/economy/imf-georgieva-ai-circular-financing-warning/).
+The head of the [International Monetary Fund](https://www.imf.org/en/News) added a fourth this week, warning that [circular financing in AI has passed $1 trillion](/economy/imf-georgieva-ai-circular-financing-warning/).
 
 ## What this means for investors
 

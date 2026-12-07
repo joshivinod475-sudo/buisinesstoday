@@ -9,7 +9,7 @@ imageCredit: "Mustard growing in a wheat field in India. Photo: D.aspis9394 / Wi
 tags: ["El Niño", "Weather", "IMD", "Rabi Crops", "Wheat", "Inflation"]
 ---
 
-A very strong **El Niño** is reshaping winter on both sides of the world. In the northern US, tens of millions of people are still waiting for their first snowfall. In India, the **India Meteorological Department (IMD)** expects a **warmer-than-normal winter**, a worry for wheat and other rabi crops.
+A very strong **El Niño** is reshaping winter on both sides of the world. In the northern US, tens of millions of people are still waiting for their first snowfall. In India, the **[India Meteorological Department](https://mausam.imd.gov.in/) (IMD)** expects a **warmer-than-normal winter**, a worry for wheat and other rabi crops.
 
 ## Key points
 
@@ -17,7 +17,7 @@ A very strong **El Niño** is reshaping winter on both sides of the world. In th
 - Very strong El Niño conditions are expected to last until about **May 2027**, according to the IMD.
 - The IMD forecasts **above-normal temperatures** across most of India from December 2026 to February 2027, with **fewer cold waves** in north-west and central India.
 - Rabi sowing covered about **26.1 million hectares** by 20 November, around **10% below** last year, according to reports.
-- In the US, more than **77 million people** are overdue for their first measurable snow of the season, according to CNN's analysis of NOAA data. Minneapolis–St Paul has set a record for the longest wait without measurable snow.
+- In the US, more than **77 million people** are overdue for their first measurable snow of the season, according to [CNN](https://edition.cnn.com/2026/12/04/weather/super-el-nino-late-snow-climate)'s analysis of [NOAA](https://www.noaa.gov/) data. Minneapolis–St Paul has set a record for the longest wait without measurable snow.
 
 ## What El Niño is
 

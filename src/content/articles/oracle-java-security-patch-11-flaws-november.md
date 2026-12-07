@@ -56,7 +56,7 @@ Updating it can also break the applications that depend on it, so teams test bef
 
 ## Why it matters in India
 
-India's banks, insurers, IT services firms and government departments run heavily on Java. The country's cyber agency, CERT-In, regularly issues advisories on Oracle's updates, and regulated entities such as banks are expected to patch critical systems promptly under the Reserve Bank of India's cyber security rules.
+India's banks, insurers, IT services firms and government departments run heavily on Java. The country's cyber agency, CERT-In, regularly issues advisories on Oracle's updates, and regulated entities such as banks are expected to patch critical systems promptly under the [Reserve Bank of India](https://www.rbi.org.in/)'s cyber security rules.
 
 For IT services companies, client contracts often set deadlines for applying security fixes. A quick inventory now saves an emergency later.
 

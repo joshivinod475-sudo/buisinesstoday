@@ -14,7 +14,7 @@ CrowdStrike is in talks to buy Zscaler, Bloomberg reported on Friday, citing peo
 
 CrowdStrike declined to comment. Zscaler did not immediately respond to a request for comment from CNBC. Talks are ongoing, and there is no guarantee a deal will be reached.
 
-**Update, 24 November: the deal is agreed.** CrowdStrike and Zscaler have announced an all-stock deal valuing Zscaler at about $43.9 billion, according to Zscaler's filing with the US Securities and Exchange Commission. Zscaler shareholders will receive 1.135 CrowdStrike shares for each share they own, about $260.41 per share based on CrowdStrike's closing price on 20 November, a premium of roughly 34%. CrowdStrike shareholders will own about 84.1% of the combined company, which will start with more than $10 billion in annual recurring revenue. CrowdStrike expects about $1 billion in annual revenue synergies within 30 months of closing. The deal still needs regulatory approval.
+**Update, 24 November: the deal is agreed.** CrowdStrike and Zscaler have announced an all-stock deal valuing Zscaler at about $43.9 billion, according to Zscaler's filing with the US [Securities and Exchange Commission](https://www.sec.gov/newsroom). Zscaler shareholders will receive 1.135 CrowdStrike shares for each share they own, about $260.41 per share based on CrowdStrike's closing price on 20 November, a premium of roughly 34%. CrowdStrike shareholders will own about 84.1% of the combined company, which will start with more than $10 billion in annual recurring revenue. CrowdStrike expects about $1 billion in annual revenue synergies within 30 months of closing. The deal still needs regulatory approval.
 
 ## Key points
 

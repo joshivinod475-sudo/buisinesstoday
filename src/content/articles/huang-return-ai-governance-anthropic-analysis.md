@@ -32,7 +32,7 @@ The column made two points.
 ## The counter-arguments
 
 - **Shareholders backed the decision.** Nvidia's stock rose about 31% on the news, as we reported in our [story on the share price](/markets/nvidia-stock-huang-return-rally-reversal/). Boards are elected by shareholders, who clearly wanted Huang back.
-- **Investigations continue.** The board said its internal review would go on. California's Department of Justice and Congress are also examining the company, so accountability has not disappeared.
+- **Investigations continue.** The board said its internal review would go on. California's [Department of Justice](https://www.justice.gov/news) and Congress are also examining the company, so accountability has not disappeared.
 - **Founder-led companies are common.** Many of the most successful technology companies have powerful founders. Investors often accept weaker oversight in exchange for strong leadership.
 
 ## Why Anthropic is exposed

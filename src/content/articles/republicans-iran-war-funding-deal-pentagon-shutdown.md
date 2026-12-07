@@ -9,7 +9,7 @@ imageCredit: "The Pentagon in Arlington, Virginia. Photo: US Department of Defen
 tags: ["Iran War", "Pentagon", "Government Shutdown", "US Congress", "Defence Spending", "Oil Prices"]
 ---
 
-Top Republicans are in serious talks with Democrats and the White House about a deal that would **limit funding for US military operations in Iran** in exchange for **tens of billions of dollars** more for the Pentagon, according to CNN, citing lawmakers and senior aides in both parties.
+Top Republicans are in serious talks with Democrats and the White House about a deal that would **limit funding for US military operations in Iran** in exchange for **tens of billions of dollars** more for the Pentagon, according to [CNN](https://edition.cnn.com/2026/12/06/politics/republicans-iran-war-funding-deal), citing lawmakers and senior aides in both parties.
 
 The talks come days before an **11 December** government funding deadline, and weeks before Democrats take control of Congress.
 

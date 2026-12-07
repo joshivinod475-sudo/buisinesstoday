@@ -8,7 +8,7 @@ on:
   # Rebuild once a day (06:30 India time) so the Google News sitemap only
   # lists stories from the last two days.
   schedule:
-    - cron: '0 1 * * *'
+    - cron: '15 */2 * * *'
   workflow_dispatch:
 
 permissions:

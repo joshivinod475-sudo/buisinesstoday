@@ -20,7 +20,7 @@ The trip comes a day after Nvidia chief executive Jensen Huang's bruising Senate
 - The expansion is expected to create more than **10,000 direct jobs**, on top of about **6,000** from the first three phases, according to reports.
 - TSMC was awarded up to **$6.6 billion in grants** and **$5 billion in loans** under the CHIPS and Science Act.
 - Commerce Secretary Howard Lutnick and chief of staff Stephen Miller were among those travelling with Trump, according to a White House official.
-- Trump is expected to be the **first sitting president** to speak at the Reagan National Defense Forum, according to the Associated Press.
+- Trump is expected to be the **first sitting president** to speak at the Reagan National Defense Forum, according to the [Associated Press](https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny).
 
 ## Why TSMC's Arizona campus matters
 

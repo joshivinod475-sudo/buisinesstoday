@@ -29,7 +29,7 @@ The Office of the National Cyber Director was created in 2021. It writes nationa
 
 ## One person, three jobs
 
-Clayton, a former chairman of the Securities and Exchange Commission, will now hold three significant roles at once: overseeing the intelligence agencies, leading AI policy and, temporarily, coordinating cybersecurity. Supporters say this links closely related areas. Critics may question whether one official can give each enough attention.
+Clayton, a former chairman of the [Securities and Exchange Commission](https://www.sec.gov/newsroom), will now hold three significant roles at once: overseeing the intelligence agencies, leading AI policy and, temporarily, coordinating cybersecurity. Supporters say this links closely related areas. Critics may question whether one official can give each enough attention.
 
 ## The legal rule on acting officials
 

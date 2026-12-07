@@ -15,7 +15,7 @@ The world's biggest technology companies have made a rare joint call for organis
 
 ## Key points
 
-- The **National Security Agency (NSA)**, the **Cybersecurity and Infrastructure Security Agency (CISA)** and the **Office of the National Cyber Director** said on 2 December that frontier AI labs had disclosed "recent discoveries that impact the security of some cryptographic systems currently in use".
+- The **[National Security Agency](https://www.nsa.gov/Press-Room/) (NSA)**, the **Cybersecurity and Infrastructure Security Agency ([CISA](https://www.cisa.gov/news-events))** and the **Office of the National Cyber Director** said on 2 December that frontier AI labs had disclosed "recent discoveries that impact the security of some cryptographic systems currently in use".
 - The agencies said the advances **do not present an "immediate and widespread threat"**, but urged organisations to "immediately accelerate the transition to **post-quantum cryptography**".
 - **Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle** said they "strongly support" the guidance.
 - Neither the government nor the companies said which cryptography is affected or what the discoveries are.

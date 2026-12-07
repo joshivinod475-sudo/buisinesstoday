@@ -9,7 +9,7 @@ imageCredit: "JD Vance speaking at an event in Arizona in 2021, before he became
 tags: ["JD Vance", "Big Tech", "AI Policy", "Nvidia", "2028 Election", "Data Centres"]
 ---
 
-Vice President **JD Vance** is tying his political future more closely to the technology industry, even as voters grow more anxious about artificial intelligence, according to a CNN analysis published on 6 December.
+Vice President **JD Vance** is tying his political future more closely to the technology industry, even as voters grow more anxious about artificial intelligence, according to a [CNN](https://edition.cnn.com/2026/12/06/politics/jd-vance-2028-nvidia-big-tech) analysis published on 6 December.
 
 Vance, a likely contender for the Republican presidential nomination in 2028, has long argued that tech enthusiasts and the populist MAGA base can coexist. That bet is now being tested.
 

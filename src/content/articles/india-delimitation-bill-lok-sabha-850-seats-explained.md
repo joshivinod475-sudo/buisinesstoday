@@ -13,11 +13,11 @@ India's Parliament has approved legislation that could expand the **Lok Sabha**,
 
 ## Key points
 
-- The **Delimitation (Second) Bill, 2026** was introduced in the Lok Sabha on 30 November, passed there on 1 December and passed the Rajya Sabha on 3 December, according to PRS Legislative Research.
+- The **Delimitation (Second) Bill, 2026** was introduced in the Lok Sabha on 30 November, passed there on 1 December and passed the Rajya Sabha on 3 December, according to [PRS Legislative Research](https://prsindia.org/billtrack/the-delimitation-second-bill-2026).
 - The maximum size of the Lok Sabha would rise to **850**: up to **815** members from states and up to **35** from union territories. The actual number would be set by a Delimitation Commission.
 - Constituencies would be redrawn using the **2011 census**, the latest available.
 - **One-third of seats** would be reserved for women, putting into effect the women's reservation law passed in 2023.
-- The related constitutional amendment must be ratified by at least **half of the state legislatures** and receive the **President's assent**, according to CNN. Reports differ on whether it has cleared both Houses; Buisinesstoday will update this when confirmed.
+- The related constitutional amendment must be ratified by at least **half of the state legislatures** and receive the **President's assent**, according to [CNN](https://edition.cnn.com/2026/12/06/india/india-delimitation-bill-explained-intl-hnk). Reports differ on whether it has cleared both Houses; Buisinesstoday will update this when confirmed.
 - An earlier attempt failed in April 2026, when a constitutional amendment fell short of the required two-thirds majority in the Lok Sabha.
 
 ## Why seats are being redistributed

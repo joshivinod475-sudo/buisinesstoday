@@ -46,7 +46,7 @@ South Florida's selling season runs from November to May, and the most expensive
 
 Among recent buyers is Harvey Jones, who bought a lakefront home for $74.3 million two years ago and was named [the first chair of Nvidia's board](/tech/nvidia-board-after-jensen-huang-ceo-search/) this week.
 
-Asking prices are not sale prices. A listing at double the purchase price shows a seller's confidence, and whether buyers agree will only be known when the homes sell. We look at that gap in our report on [a Miami Beach estate asking $170 million](/property/la-gorce-island-miami-beach-estate-170-million-listing/).
+Asking prices are not sale prices. A listing at double the purchase price shows a seller's confidence, and whether buyers agree will only be known when the homes sell.
 
 ## Why high mortgage rates do not slow this market
 
@@ -62,19 +62,16 @@ The gap inside one county makes the point. The median house in the town of Palm 
 
 **The same split exists in India.** Property consultancies have reported for the past two years that expensive homes are taking a rising share of sales in India's big cities, while affordable housing lags. As in Florida, the buyers at the top depend more on wealth than on home loans.
 
-**Buying a home abroad has rules.** A resident Indian can send up to $250,000 a year overseas under the Reserve Bank of India's Liberalised Remittance Scheme, and buying property is a permitted use. Tax is collected at source on larger remittances, and overseas property must be declared in the income tax return. The limits and tax rates change, so check the current rules with a bank or tax adviser before sending money.
+**Buying a home abroad has rules.** A resident Indian can send up to $250,000 a year overseas under the [Reserve Bank of India](https://www.rbi.org.in/)'s Liberalised Remittance Scheme, and buying property is a permitted use. Tax is collected at source on larger remittances, and overseas property must be declared in the income tax return. The limits and tax rates change, so check the current rules with a bank or tax adviser before sending money.
 
 **Property is one asset among several.** A single home, in India or abroad, concentrates a lot of money in one place. That is worth weighing against more spread-out options such as [index funds](/markets/index-funds-vs-active-funds/), and against trends closer to home such as [the changes in commercial property since hybrid work](/property/commercial-property-hybrid-workspace/).
 
 ## What to watch next
 
 - **Year-end figures** from Florida's realtor associations, which will show whether Palm Beach reaches the projected record.
-- **US interest rates.** The Federal Reserve meets on 9 December. A rise would squeeze ordinary buyers further while leaving cash buyers largely untouched.
+- **US interest rates.** The [Federal Reserve](https://www.federalreserve.gov/newsevents.htm) meets on 9 December. A rise would squeeze ordinary buyers further while leaving cash buyers largely untouched.
 - **Florida's property tax changes**, approved by voters on 3 November, which raise the tax exemption for main homes from 2027.
 
-## More from the luxury market this week
-
-- [Kevin Durant lists his Arizona home for $13.9 million](/property/kevin-durant-lists-arizona-home-paradise-valley/)
-- [Why wealthy parents are building homes to bring adult children back](/property/wealthy-parents-family-compound-homes-adult-children/)
+For the wider property picture, see our report on [US commercial real estate activity](/property/commercial-real-estate-activity-falls-october-interest-rates/).
 
 *This article is general information and not investment, tax or legal advice. It draws on market reports from Corcoran and the Miami Association of Realtors, data compiled by Manhattan Miami, and reporting by Buying Power and The Wall Street Journal. Figures from estate agents and listings have not been independently audited.*

@@ -40,7 +40,7 @@ At the end of November, XRP was trading below its major moving averages, a sign 
 
 - **ETF demand.** US spot XRP ETFs have attracted about $1.78 billion in net inflows since launch, according to SoSoValue data cited in market reports. After weeks of outflows, they took in about $7 million in the week to 27 November. Sustained inflows would mean steady buying.
 - **Ripple's business growth.** Ripple's dollar stablecoin, **RLUSD**, has grown to about $2.9 billion in supply, according to market reports, and the company has signed new bank partnerships.
-- **Regulatory clarity.** The US Securities and Exchange Commission's long lawsuit against Ripple ended in August 2025, when both sides dropped their appeals. Ripple paid a $125 million penalty set by a court in 2024.
+- **Regulatory clarity.** The US [Securities and Exchange Commission](https://www.sec.gov/newsroom)'s long lawsuit against Ripple ended in August 2025, when both sides dropped their appeals. Ripple paid a $125 million penalty set by a court in 2024.
 - **A crypto market recovery.** XRP usually moves with Bitcoin. A broad rebound would likely lift it too.
 
 ## What could push XRP down
@@ -59,7 +59,7 @@ Many websites publish XRP price targets, often promoting a trading platform or a
 
 - **Tax:** gains from virtual digital assets are taxed at 30% plus cess, regardless of how long you held them. 1% TDS applies to transfers above set limits. Losses on one crypto asset cannot be set off against gains on another or against other income.
 - **Platforms:** use exchanges registered with India's Financial Intelligence Unit (FIU-IND).
-- **No investor protection:** crypto is not regulated like shares or mutual funds by SEBI, so there is no compensation if a platform fails.
+- **No investor protection:** crypto is not regulated like shares or mutual funds by [SEBI](https://www.sebi.gov.in/), so there is no compensation if a platform fails.
 - **Scams:** fake trading apps and "guaranteed return" schemes are common. Our report on [fake video-call scams](/tech/facestealer-fake-video-call-scam-fbi-warning/) explains warning signs.
 
 For investors who want diversified exposure with clearer regulation, our guide to [index funds versus active funds](/markets/index-funds-vs-active-funds/) covers mainstream options. Developments in US crypto regulation also matter, as our report on [Coinbase's national trust charter](/markets/coinbase-national-trust-charter-us-inflation-fintech-stocks/) shows. For a wider look at choosing coins, see our guide on [how to think about the "best crypto to buy"](/markets/best-crypto-to-buy-how-to-evaluate-coins-risks/).

@@ -9,7 +9,7 @@ imageCredit: "Robots at work on car bodies at BMW's Leipzig plant. Photo: BMW We
 tags: ["Productivity", "Artificial Intelligence", "Jobs", "US Economy", "Wages", "Labour Market"]
 ---
 
-US worker productivity grew at an annual rate of 3.6% in the third quarter of 2026, its fastest pace in a year and well above the 2.8% economists had expected, according to the Bureau of Labor Statistics.
+US worker productivity grew at an annual rate of 3.6% in the third quarter of 2026, its fastest pace in a year and well above the 2.8% economists had expected, according to the [Bureau of Labor Statistics](https://www.bls.gov/).
 
 The figures have revived a question that has hung over the AI boom: if companies are spending hundreds of billions on artificial intelligence, when will it show up in the economy, and who will benefit?
 

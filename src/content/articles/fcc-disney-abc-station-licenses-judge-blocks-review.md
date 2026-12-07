@@ -9,7 +9,7 @@ imageCredit: "The Portals building in Washington, D.C., which housed the Federal
 tags: ["FCC", "Disney", "ABC", "Brendan Carr", "First Amendment", "Media Regulation"]
 ---
 
-A federal judge in Washington has stopped the Federal Communications Commission from fast-tracking a review of the broadcast licences held by Disney's eight ABC-owned television stations. The ruling on Wednesday, 25 November, is a significant win for Disney in a dispute that has become a test of how far a regulator can go against a media company that has angered the president.
+A federal judge in Washington has stopped the [Federal Communications Commission](https://www.fcc.gov/news-events) from fast-tracking a review of the broadcast licences held by Disney's eight ABC-owned television stations. The ruling on Wednesday, 25 November, is a significant win for Disney in a dispute that has become a test of how far a regulator can go against a media company that has angered the president.
 
 ## Key points
 
@@ -38,7 +38,7 @@ Broadcast licences are among the most valuable assets of a TV network. ABC's own
 
 The case also matters for the wider media industry. Broadcasters, unlike cable channels and streaming services, depend on government licences, which gives the FCC leverage. If regulators can use licence reviews to pressure networks over their coverage, media companies may become more cautious. If courts block it, the FCC's power to act against broadcasters over content will be more limited.
 
-Disney is also navigating a fast-changing entertainment business, as we covered in our report on [Amazon MGM and the James Bond franchise](/marketing/robert-pattinson-james-bond-amazon-mgm-franchise/). Questions about the independence of US regulators from the White House have also arisen at the Federal Reserve, as our report on [the Lisa Cook hearing](/economy/lisa-cook-fed-white-house-hearing-fed-independence/) explains.
+Questions about the independence of US regulators from the White House have also arisen at the [Federal Reserve](https://www.federalreserve.gov/newsevents.htm), as our report on [the Lisa Cook hearing](/economy/lisa-cook-fed-white-house-hearing-fed-independence/) explains.
 
 ## What happens next
 

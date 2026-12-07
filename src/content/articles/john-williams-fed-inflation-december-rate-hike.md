@@ -9,7 +9,7 @@ imageCredit: "The Eccles Building, headquarters of the Federal Reserve Board, in
 tags: ["Federal Reserve", "John Williams", "Inflation", "Interest Rates", "US Economy", "Monetary Policy"]
 ---
 
-New York Federal Reserve President John Williams said on Monday that the central bank still has "work to do" to bring inflation under control, but suggested further action can unfold gradually as the economy keeps growing.
+New York [Federal Reserve](https://www.federalreserve.gov/newsevents.htm) President John Williams said on Monday that the central bank still has "work to do" to bring inflation under control, but suggested further action can unfold gradually as the economy keeps growing.
 
 "Getting inflation back to 2% is 100% essential," Williams said in a speech at the University of Mount Saint Vincent in New York. "We must take actions over time that will ensure that we get inflation back to our 2% goal in a timely manner and on a sustained basis."
 
@@ -47,6 +47,6 @@ New tariffs could add to price pressure. The US is preparing [higher Section 301
 
 ## Why it matters for India
 
-Higher US interest rates tend to strengthen the dollar and can pull foreign investment out of emerging markets, including Indian shares and bonds. That can weaken the rupee and make imports, especially oil, more expensive. The Reserve Bank of India watches the Fed closely when setting its own policy. Our explainer on [the RBI repo rate](/markets/repo-rate-and-your-emi/) shows how Indian rates feed through to loans.
+Higher US interest rates tend to strengthen the dollar and can pull foreign investment out of emerging markets, including Indian shares and bonds. That can weaken the rupee and make imports, especially oil, more expensive. The [Reserve Bank of India](https://www.rbi.org.in/) watches the Fed closely when setting its own policy. Our explainer on [the RBI repo rate](/markets/repo-rate-and-your-emi/) shows how Indian rates feed through to loans.
 
 *This article is based on John Williams's prepared remarks and reporting by CNBC. It is not investment advice.*

@@ -80,7 +80,7 @@ Ask each finalist for two customers in your own industry and put one question to
 
 India has its own rules, and they come first.
 
-**Regulated entities.** Banks, non-bank lenders and payment companies must follow the Reserve Bank of India's KYC directions. These allow remote onboarding through a video-based customer identification process, which must be a live session conducted by a trained official of the regulated entity, with checks that the customer is physically in India and that the face is live. The directions have been amended several times, so work from the current text on the RBI's website and not from a vendor's summary.
+**Regulated entities.** Banks, non-bank lenders and payment companies must follow the [Reserve Bank of India](https://www.rbi.org.in/)'s KYC directions. These allow remote onboarding through a video-based customer identification process, which must be a live session conducted by a trained official of the regulated entity, with checks that the customer is physically in India and that the face is live. The directions have been amended several times, so work from the current text on the RBI's website and not from a vendor's summary.
 
 **Indian documents.** Aadhaar, PAN, voter identity cards and driving licences issued by different states vary widely in format. Test with the documents your customers actually use, including older and worn ones.
 

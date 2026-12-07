@@ -9,7 +9,7 @@ imageCredit: "The US Department of Justice building in Washington, D.C. Photo: T
 tags: ["Nvidia", "Jensen Huang", "Department of Justice", "Todd Blanche", "Megaspeed", "Export Controls"]
 ---
 
-US Attorney General **Todd Blanche** said on Sunday, 6 December, that the Justice Department has **no evidence** that Nvidia or its chief executive, **Jensen Huang**, has broken US criminal law.
+US Attorney General **Todd Blanche** said on Sunday, 6 December, that the [Justice Department](https://www.justice.gov/news) has **no evidence** that Nvidia or its chief executive, **Jensen Huang**, has broken US criminal law.
 
 "We don't have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen," Blanche said on NBC's Meet the Press.
 
@@ -17,7 +17,7 @@ US Attorney General **Todd Blanche** said on Sunday, 6 December, that the Justic
 
 - Asked whether Huang had broken any laws, Blanche said: "I mean, no. Not based on watching the hearing."
 - He said the DOJ would "reassess" if its investigations reveal new information.
-- The DOJ has **accelerated its investigation into Megaspeed**, the Singapore company suspected of diverting Nvidia chips to China, and has issued **subpoenas to Nvidia and some employees**, according to people briefed on the probe cited by CNN.
+- The DOJ has **accelerated its investigation into Megaspeed**, the Singapore company suspected of diverting Nvidia chips to China, and has issued **subpoenas to Nvidia and some employees**, according to people briefed on the probe cited by [CNN](https://edition.cnn.com/2026/12/06/politics/blanche-doj-no-evidence-nvidia-huang).
 - President Donald Trump had claimed the DOJ "exonerated" Huang. Blanche said Trump was answering whether the department had evidence of a crime, and "we don't".
 - Lawmakers from both parties remain sceptical ahead of further hearings.
 

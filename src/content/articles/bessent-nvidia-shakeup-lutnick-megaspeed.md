@@ -53,7 +53,7 @@ CNBC stated that there is no evidence Lutnick shared sensitive information with 
 
 Export controls belong to the Commerce Department. Bessent's interest comes from two directions.
 
-The Treasury is responsible for sanctions and for the financial side of national security. And Nvidia is now so large, and so central to the stock market and to the financing of the AI industry, that trouble there is a matter of financial stability. The head of the International Monetary Fund made that point this week, warning about [the economy's dependence on AI investment](/economy/imf-georgieva-ai-circular-financing-warning/).
+The Treasury is responsible for sanctions and for the financial side of national security. And Nvidia is now so large, and so central to the stock market and to the financing of the AI industry, that trouble there is a matter of financial stability. The head of the [International Monetary Fund](https://www.imf.org/en/News) made that point this week, warning about [the economy's dependence on AI investment](/economy/imf-georgieva-ai-circular-financing-warning/).
 
 His comparison with banking is revealing. Banks are supervised continuously, and regulators can remove their executives. Chipmakers are not. Bessent appears to be arguing that a company whose products are treated as strategic assets should expect a similar level of oversight.
 

@@ -41,7 +41,7 @@ The March investigation named 16 trading partners suspected of creating excess m
 
 ## What it means for markets and inflation
 
-- **Prices:** higher tariffs raise costs for US importers and consumers. Inflation is already above the Federal Reserve's target, and the Fed is expected to [raise interest rates in December](/economy/john-williams-fed-inflation-december-rate-hike/).
+- **Prices:** higher tariffs raise costs for US importers and consumers. Inflation is already above the [Federal Reserve](https://www.federalreserve.gov/newsevents.htm)'s target, and the Fed is expected to [raise interest rates in December](/economy/john-williams-fed-inflation-december-rate-hike/).
 - **Trade flows:** companies may shift supply chains again, which can benefit countries not targeted.
 - **Stocks:** exporters and retailers that depend on imports are most exposed.
 

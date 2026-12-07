@@ -47,7 +47,7 @@ The Color of the Year is a marketing programme as much as a forecast. Pantone wo
 
 Designers in fashion, home furnishings, paint, consumer electronics and packaging often reference the pick in the following year's ranges. For small businesses, it can be a cheap way to refresh social media posts, store displays or product photography. But it is not a rule: a colour that suits a beach brand may not suit a bank.
 
-For more on how brands compete for attention online, see our explainer on [Google's link spam rules and buying backlinks](/marketing/buying-backlinks-google-link-spam-rules/). Entertainment brands also lean heavily on visual identity, as our report on [Amazon MGM's plans for the James Bond franchise](/marketing/robert-pattinson-james-bond-amazon-mgm-franchise/) shows.
+For another example of cause-linked marketing, see our report on [Skechers' BOBS Giving Tuesday donations](/marketing/skechers-bobs-giving-tuesday-shelter-animals-donations/).
 
 ## What it means in India
 

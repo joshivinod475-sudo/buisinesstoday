@@ -7,11 +7,12 @@
     "images": "node scripts/make-images.mjs",
     "predev": "npm run images",
     "dev": "astro dev",
-    "prebuild": "npm run images",
+    "prebuild": "node scripts/check-articles.mjs && npm run images",
     "build": "astro build",
     "postbuild": "node scripts/make-redirects.mjs",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "check:articles": "node scripts/check-articles.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",

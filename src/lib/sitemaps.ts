@@ -8,7 +8,7 @@
 //   /sitemap/sitemap-pages.xml              home page, about/contact/legal pages, author pages
 //
 // /sitemap.xml and /sitemap-index.xml are older addresses and serve the same index.
-import { SITE, DESK } from '../site.config';
+import { SITE, BYLINE } from '../site.config';
 import { CATEGORIES, categoryUrl } from './categories';
 import { getArticles, lastModified, articleUrl, inCategory, type Article } from './articles';
 import { abs, img } from './images';
@@ -92,17 +92,17 @@ export function categoryEntries(articles: Article[]): Entry[] {
 // directly in src/pages/ is listed, except the home page and the "not found" page.
 const STATIC_PAGES = Object.keys(import.meta.glob('../pages/*.astro'))
   .map((f) => f.replace('../pages/', '').replace('.astro', ''))
-  .filter((name) => name !== 'index' && name !== '404')
+  .filter((name) => name !== 'index' && name !== '404' && name !== '410')
   .sort()
   .map((name) => `/${name}/`);
 
 /** Home page, plain pages and author pages. Plain pages carry no lastmod: it would only be a guess. */
 export function pageEntries(articles: Article[]): Entry[] {
-  const desk = articles.filter((a) => a.data.author === DESK.name);
+  const byline = articles.filter((a) => a.data.author === BYLINE.name);
   return [
     { loc: '/', lastmod: newest(articles) },
     ...STATIC_PAGES.map((loc) => ({ loc })),
-    ...(desk.length ? [{ loc: `/author/${DESK.slug}/`, lastmod: newest(desk) }] : []),
+    ...(byline.length ? [{ loc: `/author/${BYLINE.slug}/`, lastmod: newest(byline) }] : []),
   ];
 }
 

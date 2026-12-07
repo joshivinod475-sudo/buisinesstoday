@@ -23,7 +23,7 @@ Anthropic is likely to price its shares above the marketed range of $70 to $78, 
 - The offering could raise about $64.35 billion at the top of its price range, Fortune reported. That is nearly twice the total raised by every US IPO in the previous quarter.
 - Capital Economics said on Monday that the AI stock boom is in its final stages and called the listing "a key test".
 - US employers added an average of 48,000 jobs a month in the year to September, far fewer than growth of this pace would normally produce.
-- A Federal Reserve governor has warned of a "large correction" in share prices if returns on AI fall short.
+- A [Federal Reserve](https://www.federalreserve.gov/newsevents.htm) governor has warned of a "large correction" in share prices if returns on AI fall short.
 
 ## The listing
 
@@ -37,11 +37,11 @@ Joe Maher, markets economist at Capital Economics, pointed to falling share issu
 
 **From the Federal Reserve.** Governor Michelle Bowman said in a speech on 10 November that share prices could suffer a "large correction" if AI does not deliver the returns investors expect, Semafor reported. She cited about $800 billion of AI-related debt, as well as liabilities kept off company balance sheets and the circular financing in which AI companies fund each other's purchases. A shock, she said, would slow the building of AI infrastructure and weaken the wider economy.
 
-**From a former regulator.** Gary Gensler, who chaired the Securities and Exchange Commission until 2025, told CNN that the boom is a bubble and that he expects prices to fall and the economy to soften before the 2028 presidential election.
+**From a former regulator.** Gary Gensler, who chaired the [Securities and Exchange Commission](https://www.sec.gov/newsroom) until 2025, told CNN that the boom is a bubble and that he expects prices to fall and the economy to soften before the 2028 presidential election.
 
 **On the other side.** Calling something a bubble does not mean the technology is worthless. The MIT economist Ricardo Caballero has said he has no doubt AI will be transformative, and that this "does not preclude a financial bubble". Railways and the internet both changed the economy and both ruined many early investors.
 
-The International Monetary Fund's managing director raised the same concern about circular financing last week, as we reported in [the IMF's warning on AI financing](/economy/imf-georgieva-ai-circular-financing-warning/).
+The [International Monetary Fund](https://www.imf.org/en/News)'s managing director raised the same concern about circular financing last week, as we reported in [the IMF's warning on AI financing](/economy/imf-georgieva-ai-circular-financing-warning/).
 
 ## Growth without jobs
 

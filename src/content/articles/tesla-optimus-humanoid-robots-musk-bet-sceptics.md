@@ -27,7 +27,7 @@ Supporters say human-shaped robots can work in spaces built for people, using th
 
 ## The case against
 
-Scaringe, who also chairs **Mind Robotics**, a company building factory robots, told CNN that every joint in a robot needs motors, gearboxes and electronics, which add cost. "Legs are unnecessary in a manufacturing plant, so we do not have legs on our robot," he said.
+Scaringe, who also chairs **Mind Robotics**, a company building factory robots, told [CNN](https://edition.cnn.com/2026/12/06/business/elon-musk-humanoid-robot-problem) that every joint in a robot needs motors, gearboxes and electronics, which add cost. "Legs are unnecessary in a manufacturing plant, so we do not have legs on our robot," he said.
 
 Experts point to **Moravec's paradox**, the idea, described by roboticist Hans Moravec in 1988, that tasks humans find easy, such as walking and grasping objects, are among the hardest for machines. Wheels are more efficient than legs on flat factory floors, another robotics chief executive told CNN.
 

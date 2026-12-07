@@ -22,7 +22,7 @@ The honest answer is less dramatic than the fear, and more useful.
 
 A senior Trump administration official told reporters on Wednesday that there is "no indication" the recent wave of outages was caused by a cyberattack or any coordinated action. The official said the government had "a great deal of confidence" that the incidents resulted from system upgrades, patches, new hardware and other "disparate" events.
 
-The briefing covered the nationwide ground stop, the long Microsoft Outlook outage, software problems at JPMorgan Chase, the United Airlines delays, issues with Apple products and a reported blackout of the National Security Agency's classified communications network. The Director of National Intelligence, Jay Clayton, told CNBC on Tuesday: "This is not cyberattack, and this is not a coordinated effort by a nation state." That supports the view set out below: the failures look like routine changes going wrong in highly connected systems, not an attack. Details of the reported NSA outage have not been made public.
+The briefing covered the nationwide ground stop, the long Microsoft Outlook outage, software problems at JPMorgan Chase, the United Airlines delays, issues with Apple products and a reported blackout of the [National Security Agency](https://www.nsa.gov/Press-Room/)'s classified communications network. The Director of National Intelligence, Jay Clayton, told CNBC on Tuesday: "This is not cyberattack, and this is not a coordinated effort by a nation state." That supports the view set out below: the failures look like routine changes going wrong in highly connected systems, not an attack. Details of the reported NSA outage have not been made public.
 
 ## What actually happened
 

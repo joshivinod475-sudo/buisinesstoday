@@ -9,7 +9,7 @@ imageCredit: "A truck on a highway in Florida. The image is illustrative. Photo:
 tags: ["DHS", "Commercial Driver's Licence", "Trucking", "Immigration", "Department of Transportation", "Indian Truckers"]
 ---
 
-The US **Department of Homeland Security (DHS)** says **5,188** people holding **commercial driver's licences (CDLs)** have been arrested for immigration-related offences in a joint operation with the **Department of Transportation (DOT)**. Homeland Security Secretary Markwayne Mullin announced the figure on 3 December.
+The US **[Department of Homeland Security](https://www.dhs.gov/news) (DHS)** says **5,188** people holding **commercial driver's licences (CDLs)** have been arrested for immigration-related offences in a joint operation with the **Department of Transportation (DOT)**. Homeland Security Secretary Markwayne Mullin announced the figure on 3 December.
 
 The crackdown follows fatal crashes involving foreign truck drivers and has hit the trucking industry, in which immigrants, including many from India, play a large role.
 

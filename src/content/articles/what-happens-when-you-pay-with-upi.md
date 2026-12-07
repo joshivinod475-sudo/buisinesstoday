@@ -11,7 +11,7 @@ Scanning a QR code at a tea stall and paying in two seconds feels effortless. Be
 
 ## The players
 
-- **NPCI (National Payments Corporation of India):** the umbrella body, promoted by the RBI and the Indian Banks' Association, that built and runs UPI. It acts as the central switch connecting everyone.
+- **NPCI (National Payments Corporation of India):** the umbrella body, promoted by the [RBI](https://www.rbi.org.in/) and the Indian Banks' Association, that built and runs UPI. It acts as the central switch connecting everyone.
 - **Your UPI app:** PhonePe, Google Pay, Paytm, BHIM or your bank's own app. These are front-ends; most third-party apps work through partner banks.
 - **Your bank and the receiver's bank:** where the money actually sits and moves.
 

@@ -47,7 +47,7 @@ Trump has tried to balance support for the AI industry with voters' concerns abo
 
 ## What it means for AI companies and investors
 
-Higher taxes or slower write-offs would raise the cost of building AI capacity at a time when spending is already enormous. The International Energy Agency expects [data centre electricity demand to roughly double by 2030](/world/data-centre-electricity-demand-iea-2030-grids/). Investors are already nervous: technology shares had their [worst week since 2020](/markets/anthropic-ipo-debut-nasdaq-worst-week-venture-capital/) in the week of Anthropic's market debut.
+Higher taxes or slower write-offs would raise the cost of building AI capacity at a time when spending is already enormous. The [International Energy Agency](https://www.iea.org/) expects [data centre electricity demand to roughly double by 2030](/world/data-centre-electricity-demand-iea-2030-grids/). Investors are already nervous: technology shares had their [worst week since 2020](/markets/anthropic-ipo-debut-nasdaq-worst-week-venture-capital/) in the week of Anthropic's market debut.
 
 Any changes would need to pass a divided government, with a Democratic Congress and a Republican president, so a final outcome is likely to be a negotiated compromise.
 

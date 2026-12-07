@@ -23,7 +23,7 @@ President Donald Trump said on Friday that he did not want Nvidia to lose Huang,
 - **Huang admitted smuggling.** "Regretfully, I do believe that computers are being smuggled with our chips in it," he told the committee, a shift from Nvidia's earlier position that there was no evidence of diversion.
 - **His credibility was questioned by both parties.** Republican Senator Pete Ricketts called his answers troubling and suggested subpoenaing Nvidia board members to check his account.
 - **Megaspeed answers fell short.** Huang said he learned of key events involving Megaspeed, a Singapore company suspected of diverting chips to China, "sometime later", but could not say when. Asked whether his earlier statements were true, he said: "I made statements that were truthful."
-- **Talk of a criminal referral.** Senator Elizabeth Warren, the committee's top Democrat, told MS NOW that Huang "demonstrably lied to Congress" and said she would discuss a referral to the Justice Department. Senator Ruben Gallego also said he believed Huang had committed crimes. Huang has not been charged with any wrongdoing.
+- **Talk of a criminal referral.** Senator Elizabeth Warren, the committee's top Democrat, told [MS NOW](https://www.ms.now/liveblog/jensen-huang-hearing-senate-nvidia-live-updates) that Huang "demonstrably lied to Congress" and said she would discuss a referral to the [Justice Department](https://www.justice.gov/news). Senator Ruben Gallego also said he believed Huang had committed crimes. Huang has not been charged with any wrongdoing.
 - **Lutnick faces a subpoena threat.** The committee unanimously approved a motion to subpoena Commerce Secretary Howard Lutnick if he does not appear at a hearing on **17 December**.
 
 ## The background

@@ -9,7 +9,7 @@ imageCredit: "The International Monetary Fund's headquarters in Washington. Phot
 tags: ["IMF", "Kristalina Georgieva", "AI Investment", "Global Economy", "Financial Stability", "Nvidia"]
 ---
 
-The head of the International Monetary Fund has warned that the global economy has become dangerously dependent on a single source of growth: spending on artificial intelligence.
+The head of the [International Monetary Fund](https://www.imf.org/en/News) has warned that the global economy has become dangerously dependent on a single source of growth: spending on artificial intelligence.
 
 The global economy is "standing on one leg", Kristalina Georgieva told CNBC on Monday, 16 November, on the sidelines of the ASEAN summit in the Philippines. "If this leg wobbles, that can lead to financial stability troubles."
 
@@ -40,7 +40,7 @@ Three developments have come together.
 
 **The Nvidia crisis.** Nvidia is the main supplier of AI chips and a party to many of the financing deals. Its chief executive resigned on 12 November, and the company has lost more than $1 trillion in market value over the past month, CNBC reported. UBS analyst Tim Arcuri estimated that a pullback in Nvidia's financing could remove $50 billion or more from the system. We look at that in our report on [Nvidia's financing after Jensen Huang](/markets/nvidia-500-billion-ai-financing-after-huang/).
 
-**Rising interest rates.** Borrowing costs for companies are going up, with the US Federal Reserve expected to raise rates in December.
+**Rising interest rates.** Borrowing costs for companies are going up, with the US [Federal Reserve](https://www.federalreserve.gov/newsevents.htm) expected to raise rates in December.
 
 ## How dependent the economy has become
 

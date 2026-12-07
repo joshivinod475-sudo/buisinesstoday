@@ -9,7 +9,7 @@ imageCredit: "The US Treasury building in Washington. Photo: Another Believer / 
 tags: ["Treasury Yields", "Federal Reserve", "Interest Rates", "Inflation", "Bonds", "Rupee"]
 ---
 
-US government borrowing costs edged higher on Thursday, with the yield on the 10-year Treasury note at about 5.09%, as investors weighed new economic data and minutes from the Federal Reserve's October meeting that pointed towards an interest rate rise in December.
+US government borrowing costs edged higher on Thursday, with the yield on the 10-year Treasury note at about 5.09%, as investors weighed new economic data and minutes from the [Federal Reserve](https://www.federalreserve.gov/newsevents.htm)'s October meeting that pointed towards an interest rate rise in December.
 
 Traders now put the chance of a quarter-point rate rise at the Fed's 8–9 December meeting at 95%, according to CME Group's FedWatch tool, CNBC reported.
 
@@ -49,7 +49,7 @@ The latest data shows both sides. US [productivity grew 3.6% in the third quarte
 
 **The rupee.** Higher US rates tend to strengthen the dollar and put pressure on the rupee, raising the cost of imports such as oil.
 
-**The RBI's choices.** The Reserve Bank of India sets rates for Indian conditions, but large gaps with US rates can weigh on the rupee. Our explainer on [how the RBI repo rate affects your EMI](/markets/repo-rate-and-your-emi/) shows how rate decisions reach borrowers.
+**The RBI's choices.** The [Reserve Bank of India](https://www.rbi.org.in/) sets rates for Indian conditions, but large gaps with US rates can weigh on the rupee. Our explainer on [how the RBI repo rate affects your EMI](/markets/repo-rate-and-your-emi/) shows how rate decisions reach borrowers.
 
 **For Indians with US exposure,** higher yields mean better returns on new dollar deposits and bonds, but losses on existing long-term bonds and pressure on high-valuation growth stocks, including the newly listed [Anthropic](/markets/anthropic-ipo-prices-83-record-81-billion/).
 

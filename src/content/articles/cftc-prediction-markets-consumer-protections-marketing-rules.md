@@ -9,7 +9,7 @@ imageCredit: "The sportsbook at the MGM Grand in Las Vegas. The image is illustr
 tags: ["Prediction Markets", "CFTC", "Kalshi", "Polymarket", "Regulation", "Sports Betting"]
 ---
 
-The US **Commodity Futures Trading Commission (CFTC)** is proposing new consumer protections for **prediction markets** that would treat them more like sportsbooks, CNN reported on 3 December, citing three people familiar with the plans.
+The US **[Commodity Futures Trading Commission](https://www.cftc.gov/PressRoom) (CFTC)** is proposing new consumer protections for **prediction markets** that would treat them more like sportsbooks, [CNN](https://edition.cnn.com/2026/12/03/business/cftc-consumer-protections-for-prediction-markets) reported on 3 December, citing three people familiar with the plans.
 
 The proposal includes the first federal **marketing restrictions** for prediction companies and limits on some of the **incentives** they use to encourage users to trade more.
 

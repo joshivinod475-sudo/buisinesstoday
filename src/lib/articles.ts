@@ -1,12 +1,15 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { SITE, DESK } from '../site.config';
+import { SITE, BYLINE } from '../site.config';
 import { MAIN_CATEGORIES, getCategory, topOf, childrenOf, belongsTo, type Category } from './categories';
 
 export type Article = CollectionEntry<'articles'>;
 
-/** All published articles, newest first. */
+/** All published articles, newest first. A story dated in the future is scheduled:
+ *  it stays off every page, list and sitemap until a build runs after its date
+ *  (the deploy workflow rebuilds every two hours). */
 export async function getArticles(): Promise<Article[]> {
-  const all = await getCollection('articles', ({ data }) => !data.draft);
+  const now = Date.now();
+  const all = await getCollection('articles', ({ data }) => !data.draft && data.date.getTime() <= now);
   return all.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 
@@ -45,9 +48,9 @@ export function articleUrl(a: Article) {
   return `/${topOf(getCategory(a.data.category)).slug}/${a.id}/`;
 }
 
-/** Link to the author page, if the byline is the in-house desk. */
+/** Link to the author page, for the site's byline. */
 export function authorUrl(name: string) {
-  return name === DESK.name ? `/author/${DESK.slug}/` : undefined;
+  return name === BYLINE.name ? `/author/${BYLINE.slug}/` : undefined;
 }
 
 /** Stories that belong on a category's page (a parent also lists its subcategories' stories). */
@@ -66,7 +69,16 @@ export async function getSections(): Promise<Section[]> {
     .map((cat) => ({ cat, children: childrenOf(cat).filter((s) => inCategory(articles, s).length > 0) }));
 }
 
-/** The main menu: the sections above, minus categories marked "menu": false. */
+/** A category needs at least this many stories to appear in the main menu. Thinner
+ *  categories keep their pages (and stay in the footer), but are not promoted in the menu. */
+export const MENU_MIN_STORIES = 5;
+
+/** The main menu: the sections above, minus categories marked "menu": false and
+ *  categories or subcategories with fewer than MENU_MIN_STORIES stories. */
 export async function getMenu(): Promise<Section[]> {
-  return (await getSections()).filter((s) => s.cat.menu !== false);
+  const articles = await getArticles();
+  const enough = (c: Category) => inCategory(articles, c).length >= MENU_MIN_STORIES;
+  return (await getSections())
+    .filter((s) => s.cat.menu !== false && enough(s.cat))
+    .map((s) => ({ cat: s.cat, children: s.children.filter(enough) }));
 }

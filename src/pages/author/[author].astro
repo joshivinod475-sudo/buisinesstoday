@@ -1,0 +1,53 @@
+---
+// The author page. There is one byline on the site: the real author once
+// src/data/author.json is filled in (a Person, with ProfilePage + Person schema),
+// otherwise the Editorial Desk. When the real author is set, the old
+// /author/editorial-desk/ address 301-redirects here (see scripts/make-redirects.mjs).
+import Base from '../../layouts/Base.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { SITE, BYLINE, AUTHOR } from '../../site.config';
+import { getArticles, articleUrl } from '../../lib/articles';
+import { abs } from '../../lib/images';
+import { collectionPage, breadcrumbs, person, IDS } from '../../lib/schema';
+
+export function getStaticPaths() {
+  return [{ params: { author: BYLINE.slug } }];
+}
+
+const items = (await getArticles()).filter((a) => a.data.author === BYLINE.name);
+const url = `${SITE.url}/author/${BYLINE.slug}/`;
+const description = BYLINE.person
+  ? `${BYLINE.name}, ${AUTHOR.role} of ${SITE.name}${AUTHOR.city ? `, ${AUTHOR.city}, India` : ''}. Latest stories and background.`
+  : `Stories by the ${BYLINE.name}, the in-house news team of ${SITE.name}.`;
+const list = collectionPage({ url, name: BYLINE.name, description, items: items.slice(0, 20).map((a) => ({ url: abs(articleUrl(a)), name: a.data.title })) });
+const jsonLd = BYLINE.person
+  ? [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'ProfilePage',
+        '@id': `${url}#profile`,
+        url,
+        name: `${BYLINE.name} | ${SITE.name}`,
+        isPartOf: { '@id': IDS.SITE_ID },
+        mainEntity: person(),
+      },
+      list,
+      breadcrumbs([{ name: 'Home', url: `${SITE.url}/` }, { name: BYLINE.name, url }]),
+    ]
+  : [list, breadcrumbs([{ name: 'Home', url: `${SITE.url}/` }, { name: BYLINE.name, url }])];
+---
+<Base title={BYLINE.name} description={description} jsonLd={jsonLd}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>{BYLINE.name}</span></nav>
+  <div class="author-box author-page">
+    <img src={BYLINE.photo} width="96" height="96" alt={BYLINE.person ? `Photo of ${BYLINE.name}` : ''} />
+    <div>
+      <h1>{BYLINE.name}</h1>
+      <p class="author-role">{BYLINE.role}</p>
+      {BYLINE.bio && <p>{BYLINE.bio}</p>}
+      {BYLINE.linkedin && <p><a href={BYLINE.linkedin} rel="me noopener" target="_blank">LinkedIn profile</a></p>}
+      <p>Read our <a href="/editorial-standards/">editorial standards</a>, or write to us at <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+    </div>
+  </div>
+  <div class="section-head"><h2>Latest from {BYLINE.person ? BYLINE.name : `the ${BYLINE.name}`}</h2></div>
+  <div class="grid">{items.map((a) => <ArticleCard article={a} />)}</div>
+</Base>

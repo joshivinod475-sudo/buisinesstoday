@@ -9,7 +9,7 @@ imageCredit: "The Apex Building, headquarters of the Federal Trade Commission, i
 tags: ["Tariffs", "Tariff Refunds", "FTC", "IEEPA", "Consumer Protection", "US Economy"]
 ---
 
-Seven Democratic senators have asked the US Federal Trade Commission to investigate whether large companies are breaking the law by keeping tariff refunds instead of passing them on to customers who paid higher prices.
+Seven Democratic senators have asked the US [Federal Trade Commission](https://www.ftc.gov/news-events) to investigate whether large companies are breaking the law by keeping tariff refunds instead of passing them on to customers who paid higher prices.
 
 In a letter to FTC Chairman Andrew Ferguson dated 11 November, the senators argued that companies which raised prices "ostensibly due to tariff costs" and then refuse to refund consumers may be violating the FTC Act, which bans unfair and deceptive business practices.
 

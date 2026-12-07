@@ -15,8 +15,8 @@ The idea has drawn fierce opposition from astronomers, environmental groups and 
 
 ## Key points
 
-- Eärendil-1 could light up an area about **5 km wide** with light as bright as **four full moons**, according to a peer-reviewed paper cited by CNN.
-- The **Federal Communications Commission (FCC)** approved the satellite's radio licence in **July 2026**. Opponents have asked the full commission to reverse that decision.
+- Eärendil-1 could light up an area about **5 km wide** with light as bright as **four full moons**, according to a peer-reviewed paper cited by [CNN](https://edition.cnn.com/2026/12/04/science/space-mirror-reflect-orbital-earendil-1).
+- The **[Federal Communications Commission](https://www.fcc.gov/news-events) (FCC)** approved the satellite's radio licence in **July 2026**. Opponents have asked the full commission to reverse that decision.
 - The application drew around **1,800 public comments**, most of them opposed, far more than a typical satellite filing.
 - The launch is expected in **2027**, according to CNN.
 - Reflect Orbital says it could eventually launch **tens of thousands** of mirrors, but has not yet applied for a large constellation.

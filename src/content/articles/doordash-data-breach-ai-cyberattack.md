@@ -18,12 +18,12 @@ It is one of the most prominent cases so far of a large company publicly blaming
 - Attackers had access to some DoorDash systems from **22 October to 25 November 2026**, according to reports.
 - The exposed data mainly includes **names, email addresses, phone numbers and delivery addresses**.
 - DoorDash says **bank account details, payment card data and passwords** were not accessed, according to reports.
-- Affected users are in the **US, Canada, Australia and New Zealand**, Bloomberg reported. DoorDash has not said how many people were affected.
+- Affected users are in the **US, Canada, Australia and New Zealand**, [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia) reported. DoorDash has not said how many people were affected.
 - DoorDash says it cut off access, fixed the affected systems and informed law enforcement. It says it has seen no evidence that the data has been misused.
 
 ## What we do not know
 
-DoorDash has not said which AI tools were used, which weakness was exploited or who was behind the attack. Reports differ on which groups were affected: BleepingComputer reported that delivery drivers ("Dashers") were affected, while it was not clear whether customers and merchants were also included.
+DoorDash has not said which AI tools were used, which weakness was exploited or who was behind the attack. Reports differ on which groups were affected: [BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/) reported that delivery drivers ("Dashers") were affected, while it was not clear whether customers and merchants were also included.
 
 ## How AI is changing cyberattacks
 

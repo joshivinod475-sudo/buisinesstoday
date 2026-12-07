@@ -9,7 +9,7 @@ imageCredit: "Transmission towers in East Texas. Photo: Matthew T Rader / Wikime
 tags: ["Data Centres", "IEA", "Electricity Demand", "Power Grids", "Artificial Intelligence", "Energy"]
 ---
 
-Global electricity use by data centres could double to about 1,000 terawatt-hours a year by 2030, the International Energy Agency (IEA) said, warning that grid capacity, tight supply chains and local opposition could delay new projects.
+Global electricity use by data centres could double to about 1,000 terawatt-hours a year by 2030, the [International Energy Agency](https://www.iea.org/) (IEA) said, warning that grid capacity, tight supply chains and local opposition could delay new projects.
 
 That is roughly the electricity consumption of Japan today. The warning, in the agency's latest long-term outlook, comes as the AI boom drives a rush to build data centres from Texas to Finland.
 

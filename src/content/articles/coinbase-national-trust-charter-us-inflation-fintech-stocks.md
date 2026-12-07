@@ -42,9 +42,9 @@ Their argument is that crypto firms are getting the standing of a federal bank c
 
 The bigger market mover was the US inflation report. The [Consumer Price Index](https://www.bls.gov/news.release/cpi.htm) rose 0.4% in October from September. That was slower than the previous month's 0.6% but above forecasts. Core prices, which leave out food and energy, rose 0.3% for a third month running.
 
-There was an unusual gap in the report. The Bureau of Labor Statistics could not publish a year-on-year inflation rate because price data was not collected in October 2025, during the US government shutdown. Private estimates put annual inflation at roughly 3.8% to 4%.
+There was an unusual gap in the report. The [Bureau of Labor Statistics](https://www.bls.gov/) could not publish a year-on-year inflation rate because price data was not collected in October 2025, during the US government shutdown. Private estimates put annual inflation at roughly 3.8% to 4%.
 
-Federal Reserve officials responded firmly. Governor Christopher Waller said a half-percentage-point increase should be considered if inflation keeps its momentum, and regional Fed presidents Lorie Logan and Austan Goolsbee made similar points during the week. The Fed's next decision is due on 9 December.
+[Federal Reserve](https://www.federalreserve.gov/newsevents.htm) officials responded firmly. Governor Christopher Waller said a half-percentage-point increase should be considered if inflation keeps its momentum, and regional Fed presidents Lorie Logan and Austan Goolsbee made similar points during the week. The Fed's next decision is due on 9 December.
 
 ## Why lenders fell and card networks rose
 
@@ -54,13 +54,13 @@ Higher interest rates do not hit all fintech companies the same way.
 
 **Payment networks are more insulated.** Mastercard and Visa earn a small fee on every transaction and carry no lending risk, so their income tends to rise with prices. Both gained for a sixth week. Citi raised its price target on Mastercard to $800 from $675 and on Visa to $490, while Morgan Stanley lifted its Visa target to $471, according to analyst notes reported by Stocktwits. Price targets are opinions about the future and are often wrong.
 
-The same logic applies in India. When the Reserve Bank of India changes its policy rate, [loan EMIs move with the repo rate](/markets/repo-rate-and-your-emi/), and lenders feel the change well before payment companies do.
+The same logic applies in India. When the [Reserve Bank of India](https://www.rbi.org.in/) changes its policy rate, [loan EMIs move with the repo rate](/markets/repo-rate-and-your-emi/), and lenders feel the change well before payment companies do.
 
 ## Other fintech news this week
 
 - **Robinhood** reported October figures on 12 November: 28.9 million funded customers, $15.1 billion in net deposits for the month, and a 136% rise in event-contract trading volume from a year earlier.
 - **PayPal** announced a tie-up with Workday on 12 November that lets employees at participating companies route their salary into PayPal and get paid early. Its Venmo unit launched a receipt-scanning tool for splitting bills on 9 November.
-- **FINRA**, the US brokerage industry's self-regulator, proposed shrinking its board from 25 seats to 20 and ending the majority that public members have held since 1996. The plan, filed with the Securities and Exchange Commission, would give industry representatives at least seven seats and public members at least five.
+- **FINRA**, the US brokerage industry's self-regulator, proposed shrinking its board from 25 seats to 20 and ending the majority that public members have held since 1996. The plan, filed with the [Securities and Exchange Commission](https://www.sec.gov/newsroom), would give industry representatives at least seven seats and public members at least five.
 
 ## What it means for Indian readers
 

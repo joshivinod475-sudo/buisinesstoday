@@ -1,8 +1,8 @@
 ---
 import '../styles/global.css';
-import { SITE, DESK } from '../site.config';
+import { SITE, BYLINE, GA4_ID } from '../site.config';
 import { categoryUrl } from '../lib/categories';
-import { getArticles, getSections, articleUrl } from '../lib/articles';
+import { getArticles, getSections, getMenu, articleUrl } from '../lib/articles';
 import { abs } from '../lib/images';
 import { organization } from '../lib/schema';
 
@@ -40,7 +40,7 @@ const breaking = (await getArticles()).slice(0, 8);
 // Menu and footer sections come from src/data/categories.json. Categories and
 // subcategories with no published stories are left out until they have one.
 const sections = await getSections();
-const menu = sections.filter((s) => s.cat.menu !== false);
+const menu = await getMenu();
 // The subcategory page being viewed, if any (/category/<parent>/<sub>/...).
 const subSlug = path.match(/^\/category\/[^/]+\/(?!page\/)([^/]+)\//)?.[1];
 const isCategoryHome = (slug: string) => path === `/category/${slug}/`;
@@ -63,14 +63,19 @@ if (!schemas.some((s) => s['@graph'])) schemas.push({ '@context': 'https://schem
         document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
       })();
     </script>
-    <!-- Google tag (Google Analytics / GA4) -->
-    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJM2GG8R"></script>
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    </script>
     <meta charset="utf-8" />
+    <!-- Google tag (gtag.js) for Google Analytics 4. The Measurement ID is set in src/site.config.ts (GA4_ID).
+         It replaces an earlier Tag Manager loader that never sent the 'gtm.js' start event, so no GA4 hits were recorded. -->
+    {GA4_ID && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA4_ID}`}></script>}
+    {GA4_ID && (
+      <script is:inline define:vars={{ GA4_ID }}>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        window.gtag = gtag;
+        gtag('js', new Date());
+        gtag('config', GA4_ID);
+      </script>
+    )}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
@@ -209,7 +214,7 @@ if (!schemas.some((s) => s['@graph'])) schemas.push({ '@context': 'https://schem
             <ul>
               <li><a href="/">Home</a></li>
               <li><a href="/category/all/">All News</a></li>
-              <li><a href={`/author/${DESK.slug}/`}>{DESK.name}</a></li>
+              <li><a href={`/author/${BYLINE.slug}/`}>{BYLINE.name}</a></li>
               <li><a href="/about/">About Us</a></li>
               <li><a href="/editorial-standards/">Editorial Standards</a></li>
               <li><a href="/contact/">Contact Us</a></li>

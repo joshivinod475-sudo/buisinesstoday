@@ -9,7 +9,7 @@ imageCredit: "UBS and Credit Suisse buildings at Paradeplatz, Zurich. Photo: Ank
 tags: ["Billionaires", "UBS", "Wealth", "AI Boom", "India Billionaires", "Inequality"]
 ---
 
-The number of billionaires in the world has passed **3,000** for the first time, driven by the boom in artificial intelligence, according to the Swiss bank **UBS**. Its annual Billionaire Ambitions Report, published on 3 December, counts **3,302** billionaires across 47 markets, up more than **13%** in a year.
+The number of billionaires in the world has passed **3,000** for the first time, driven by the boom in artificial intelligence, according to the Swiss bank **[UBS](https://www.ubs.com/mx/en/wealthmanagement/who-we-serve/family-office-and-uhnw/billionaire-ambitions-report.html)**. Its annual Billionaire Ambitions Report, published on 3 December, counts **3,302** billionaires across 47 markets, up more than **13%** in a year.
 
 India's billionaire count rose to **211**, the second-highest in the Asia-Pacific region after mainland China.
 

@@ -53,7 +53,7 @@ The Senate and House versions differ, and both chambers must agree on identical 
 
 ## What it means for data centres and AI
 
-Data centres are at the centre of the debate. The International Energy Agency expects [their electricity use to roughly double by 2030](/world/data-centre-electricity-demand-iea-2030-grids/). Faster permitting could help connect new power supplies, while the requirement to pay for transmission responds to voters' anger about rising bills, an issue that featured in the [Texas elections](/world/texas-election-data-centre-boom-democrats-ai-moratorium/) and in [debates over taxing data centres](/economy/ai-data-centre-tax-debate-trump-democrats/).
+Data centres are at the centre of the debate. The [International Energy Agency](https://www.iea.org/) expects [their electricity use to roughly double by 2030](/world/data-centre-electricity-demand-iea-2030-grids/). Faster permitting could help connect new power supplies, while the requirement to pay for transmission responds to voters' anger about rising bills, an issue that featured in the [Texas elections](/world/texas-election-data-centre-boom-democrats-ai-moratorium/) and in [debates over taxing data centres](/economy/ai-data-centre-tax-debate-trump-democrats/).
 
 ## Lessons for India
 

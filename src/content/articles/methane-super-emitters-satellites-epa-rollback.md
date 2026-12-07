@@ -17,7 +17,7 @@ The technology is getting better just as some governments step back from regulat
 
 - Methane traps roughly 80 times more heat than carbon dioxide over 20 years and is responsible for about 30% of today's warming.
 - About 60% of methane emissions come from human activities, including fossil fuels, farming and landfills.
-- The fossil fuel industry produces around 35% of human-caused methane, and there is "still no sign" of it falling, according to the International Energy Agency (IEA).
+- The fossil fuel industry produces around 35% of human-caused methane, and there is "still no sign" of it falling, according to the [International Energy Agency](https://www.iea.org/) (IEA).
 - Technology exists to cut about 70% of methane from fossil fuel production, the IEA says.
 - The US EPA has proposed weakening Biden-era methane rules, including scrapping its "Super Emitter Program".
 

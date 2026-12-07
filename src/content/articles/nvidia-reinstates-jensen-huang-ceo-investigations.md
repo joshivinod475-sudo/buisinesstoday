@@ -21,7 +21,7 @@ President Donald Trump said he had personally intervened. "I made the deal," he 
 - Nvidia's shares rose 31% on Monday, adding nearly $1 trillion in market value, before falling about 6% on Tuesday.
 - Trump said the government gave the board assurances that Huang is not a national security risk.
 - Nvidia's own investigation into whether Huang was targeted by foreign intelligence is continuing.
-- California's Department of Justice and, according to Reuters, the SEC are also looking at the company.
+- California's [Department of Justice](https://www.justice.gov/news) and, according to Reuters, the SEC are also looking at the company.
 
 ## How the reversal happened
 

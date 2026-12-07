@@ -9,9 +9,9 @@ imageCredit: "A smartphone showing a social media app. The image is illustrative
 tags: ["Sextortion", "Child Safety", "Department of Justice", "FBI", "Meta", "Online Safety"]
 ---
 
-The US **Justice Department**, the **FBI** and **Homeland Security Investigations (HSI)** announced on Friday, 4 December, a joint effort with technology companies to fight **financially motivated sextortion** of children by criminal networks in West Africa.
+The US **[Justice Department](https://www.justice.gov/news)**, the **FBI** and **Homeland Security Investigations (HSI)** announced on Friday, 4 December, a joint effort with technology companies to fight **financially motivated sextortion** of children by criminal networks in West Africa.
 
-**Meta**, which owns Facebook, Instagram and WhatsApp, said it had removed more than **1.8 million** suspected sextortion accounts linked to Nigeria and Côte d'Ivoire in the past three months.
+**[Meta](https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/)**, which owns Facebook, Instagram and WhatsApp, said it had removed more than **1.8 million** suspected sextortion accounts linked to Nigeria and Côte d'Ivoire in the past three months.
 
 *This article discusses the sexual exploitation of children.*
 

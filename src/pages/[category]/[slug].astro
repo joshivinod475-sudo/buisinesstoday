@@ -2,7 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import SideStory from '../../components/SideStory.astro';
-import { SITE, DESK } from '../../site.config';
+import { SITE, BYLINE } from '../../site.config';
 import { getCategory, topOf, colorOf, categoryUrl } from '../../lib/categories';
 import { getArticles, formatDate, isoDate, readingTime, wordCount, lastModified, authorUrl, type Article } from '../../lib/articles';
 import { img, srcset, abs, schemaImages } from '../../lib/images';
@@ -71,7 +71,7 @@ const jsonLd = [
       <p class="dek">{description}</p>
       <div class="byline">
         <span class="by-author">
-          <img src="/icon-192.png" width="32" height="32" alt="" loading="lazy" decoding="async" />
+          <img src={author === BYLINE.name ? BYLINE.photo : "/icon-192.png"} width="32" height="32" alt="" loading="lazy" decoding="async" />
           {byUrl ? <a href={byUrl} rel="author">{author}</a> : <span>{author}</span>}
         </span>
         <span>Published <time datetime={isoDate(date)}>{formatDate(date)}</time></span>
@@ -101,14 +101,15 @@ const jsonLd = [
 
         <p class="note">This article is for general information only and is not financial, investment, medical or legal advice. See our <a href="/disclaimer/">disclaimer</a>.</p>
 
-        {author === DESK.name && (
+        {author === BYLINE.name && (
           <div class="author-box">
-            <img src="/icon-192.png" width="64" height="64" alt="" loading="lazy" decoding="async" />
+            <img src={BYLINE.photo} width="64" height="64" alt={BYLINE.person ? `Photo of ${BYLINE.name}` : ''} loading="lazy" decoding="async" />
             <div>
-              <p class="author-name"><a href={byUrl} rel="author">{DESK.name}</a></p>
-              <p class="author-role">{DESK.role}</p>
-              <p>{DESK.bio}</p>
-              <a class="author-more" href={byUrl}>More from {DESK.name} →</a>
+              <p class="author-name"><a href={byUrl} rel="author">{BYLINE.name}</a></p>
+              <p class="author-role">{BYLINE.role}</p>
+              {BYLINE.bio && <p>{BYLINE.bio}</p>}
+              <a class="author-more" href={byUrl}>More from {BYLINE.name} →</a>
+              {BYLINE.linkedin && <> · <a href={BYLINE.linkedin} rel="me noopener" target="_blank">LinkedIn</a></>}
             </div>
           </div>
         )}

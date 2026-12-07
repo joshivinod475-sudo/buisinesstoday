@@ -23,7 +23,7 @@ The ministry said the rules, published on 2 December for public comment, would b
 
 ## Why China is acting now
 
-Humanoid robots are moving into homes, elder care, healthcare, childcare and public services, the ministry said, but the industry has lacked binding ethical standards. China has made humanoid robots a strategic priority in its technology race with the US, and Chinese companies accounted for most global humanoid robot shipments last year, according to CNN, outpacing US rivals such as Tesla and Figure AI.
+Humanoid robots are moving into homes, elder care, healthcare, childcare and public services, the ministry said, but the industry has lacked binding ethical standards. China has made humanoid robots a strategic priority in its technology race with the US, and Chinese companies accounted for most global humanoid robot shipments last year, according to [CNN](https://edition.cnn.com/2026/12/04/tech/china-robot-relationship-rules-intl-hnk), outpacing US rivals such as Tesla and Figure AI.
 
 The draft follows earlier Chinese rules on AI chatbots that imitate human personalities. The Cyberspace Administration of China and other agencies issued rules, effective from July 2026, requiring providers of human-like AI companions to watch for signs of addiction or extreme emotion and to restrict access for minors.
 

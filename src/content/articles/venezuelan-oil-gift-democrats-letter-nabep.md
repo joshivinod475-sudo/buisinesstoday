@@ -11,7 +11,7 @@ tags: ["Venezuela", "Oil", "NABEP", "Donald Trump", "US Senate", "Energy"]
 
 Six Democratic senators are pressing the Trump administration for details of an arrangement that brought **1 million barrels of Venezuelan oil** to Texas shortly before November's midterm elections. President Donald Trump described the oil as a free "gift" to US taxpayers.
 
-The senators, including Elizabeth Warren, Ron Wyden and Adam Schiff, planned to send their letter to senior officials on 4 December, according to CNN, which first reported it.
+The senators, including Elizabeth Warren, Ron Wyden and Adam Schiff, planned to send their letter to senior officials on 4 December, according to [CNN](https://edition.cnn.com/2026/12/04/business/venezuelan-oil-trump-investigation), which first reported it.
 
 ## Key points
 

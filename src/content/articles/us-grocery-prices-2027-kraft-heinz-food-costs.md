@@ -13,7 +13,7 @@ US consumers are already cutting back on groceries, yet food prices could rise a
 
 ## Key points
 
-- Shoppers bought **1.1% less** across dozens of grocery categories, excluding dairy, than a year earlier, while their spending rose **2.6%**, according to an analysis by financial services firm **Stifel** cited by CNN.
+- Shoppers bought **1.1% less** across dozens of grocery categories, excluding dairy, than a year earlier, while their spending rose **2.6%**, according to an analysis by financial services firm **Stifel** cited by [CNN](https://edition.cnn.com/2026/12/05/business/grocery-prices-food-companies).
 - Prices across those categories are roughly **35% higher** than in 2020, Stifel found.
 - **Kraft Heinz** expects its costs to rise by **more than 5%** next year and plans to raise prices in 2027. Its chief executive, Steve Cahillane, said 2027 would likely bring "more pricing, not less".
 - The company says it absorbed about **80%** of higher costs this year.
@@ -29,11 +29,11 @@ Many Americans are buying less and switching to cheaper **store brands**. Food m
 
 ## What it means for inflation and interest rates
 
-Food is one of the most visible parts of inflation. Rising grocery prices in 2027 could keep pressure on the Federal Reserve even as the job market weakens, as our report on [November's US jobs data](/economy/us-jobs-report-november-2026-payrolls-fall-6000/) shows.
+Food is one of the most visible parts of inflation. Rising grocery prices in 2027 could keep pressure on the [Federal Reserve](https://www.federalreserve.gov/newsevents.htm) even as the job market weakens, as our report on [November's US jobs data](/economy/us-jobs-report-november-2026-payrolls-fall-6000/) shows.
 
 ## The India angle
 
-India faces similar pressures. Higher crude prices raise transport and packaging costs, and fertiliser prices affect the government's subsidy bill. A very strong El Niño also threatens winter crops, as our report on [El Niño and India's rabi season](/economy/super-el-nino-warm-winter-us-snow-india-rabi-crops/) explains. Indian FMCG companies have been raising prices or reducing pack sizes, and food inflation is a key factor in the RBI's interest rate decisions.
+India faces similar pressures. Higher crude prices raise transport and packaging costs, and fertiliser prices affect the government's subsidy bill. A very strong El Niño also threatens winter crops, as our report on [El Niño and India's rabi season](/economy/super-el-nino-warm-winter-us-snow-india-rabi-crops/) explains. Indian FMCG companies have been raising prices or reducing pack sizes, and food inflation is a key factor in the [RBI](https://www.rbi.org.in/)'s interest rate decisions.
 
 ## Frequently asked questions
 

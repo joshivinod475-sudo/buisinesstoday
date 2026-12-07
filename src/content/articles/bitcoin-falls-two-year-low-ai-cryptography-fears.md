@@ -11,11 +11,11 @@ tags: ["Bitcoin", "Cryptocurrency", "Cryptography", "AI", "Quantum Computing", "
 
 **Bitcoin** fell to its lowest level in more than two years on Thursday, 3 December, after warnings that advances in artificial intelligence could weaken the cryptography that secures digital assets.
 
-The world's largest cryptocurrency fell more than **14%**, dipping below **$51,000**, before recovering to about **$52,500** by the US market close, down roughly 12% on the day, according to CNN.
+The world's largest cryptocurrency fell more than **14%**, dipping below **$51,000**, before recovering to about **$52,500** by the US market close, down roughly 12% on the day, according to [CNN](https://edition.cnn.com/2026/12/03/investing/bitcoin-crypto-ai-cryptography).
 
 ## Key points
 
-- The **National Security Agency (NSA)** said on 2 December that AI companies had disclosed discoveries affecting the security of "some cryptographic systems currently in use", though it said there was no immediate, widespread threat.
+- The **[National Security Agency](https://www.nsa.gov/Press-Room/) (NSA)** said on 2 December that AI companies had disclosed discoveries affecting the security of "some cryptographic systems currently in use", though it said there was no immediate, widespread threat.
 - Major technology firms, including Amazon, Apple, Google, Microsoft, OpenAI and Anthropic, urged organisations to adopt **post-quantum cryptography** "as soon as possible".
 - **Ether** fell as much as 11% and **Solana** as much as 13% before paring losses.
 - Shares of **Coinbase** fell almost 10%, and **Strategy**, the largest corporate holder of Bitcoin, fell more than 15%.

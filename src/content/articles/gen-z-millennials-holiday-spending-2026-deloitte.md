@@ -29,7 +29,7 @@ Older shoppers, by contrast, are cutting back.
 
 ## Why younger shoppers are spending more
 
-Brian McCarthy, Deloitte's retail strategy lead, told CNN that Gen Z is "maturing into their spending years", while millennials have growing families and incomes. After pulling back sharply in 2025, when tariffs pushed up prices, many younger consumers feel more secure in their jobs and are willing to spend on things they see as good value.
+Brian McCarthy, Deloitte's retail strategy lead, told [CNN](https://edition.cnn.com/2026/12/03/economy/gen-z-millennials-holiday-spending) that Gen Z is "maturing into their spending years", while millennials have growing families and incomes. After pulling back sharply in 2025, when tariffs pushed up prices, many younger consumers feel more secure in their jobs and are willing to spend on things they see as good value.
 
 That does not mean spending freely. Shoppers are hunting for deals on premium products that last, such as appliances, rather than buying cheaper alternatives. Nearly all Gen Z shoppers in Deloitte's survey planned to shop during the Black Friday–Cyber Monday weekend, when online spending hit record levels, as our report on [Cyber Monday 2026](/smes/cyber-monday-2026-spending-amazon-deals-after-sale/) shows.
 

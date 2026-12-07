@@ -11,7 +11,7 @@ tags: ["Chuck Schumer", "US Senate", "Democrats", "Senate Majority Leader", "US 
 
 **Chuck Schumer**, the long-serving leader of the US Senate's Democrats, says he will retire in 2028, ending a political career of almost half a century. The 76-year-old New York senator announced the decision on Sunday, 6 December, in an interview with The New York Times and at a press conference outside the World Trade Center in Manhattan.
 
-"This is where I pass the baton," he said, according to CNN.
+"This is where I pass the baton," he said, according to [CNN](https://edition.cnn.com/2026/12/06/politics/chuck-schumer-retires-senator).
 
 ## Key points
 

@@ -9,7 +9,7 @@ imageCredit: "A Wall Street sign in New York. Photo: Benoît Prieur / Wikimedia 
 tags: ["AI Bubble", "Gary Gensler", "Recession", "Stock Market", "Artificial Intelligence", "Debt"]
 ---
 
-The artificial intelligence boom is a bubble that is likely to burst and cause a US recession before the 2028 presidential election, former Securities and Exchange Commission chair Gary Gensler told CNN.
+The artificial intelligence boom is a bubble that is likely to burst and cause a US recession before the 2028 presidential election, former [Securities and Exchange Commission](https://www.sec.gov/newsroom) chair Gary Gensler told CNN.
 
 "It's already a bubble," said Gensler, who led the SEC from 2021 to 2025 and now teaches at MIT. "The only question is if it's a soft recession or something more dramatic."
 
@@ -29,7 +29,7 @@ His comments make him the most senior former US regulator to warn publicly of an
 
 **Spending outruns profits.** Money is pouring into data centres and chips faster than AI companies can turn it into profit. "It's just the extraordinary size of it all," he said.
 
-**Hidden borrowing.** Gensler, who also chaired the Commodity Futures Trading Commission under President Obama, highlighted circular financing, where chipmakers invest in customers who then buy their chips, and complex off-balance-sheet structures. "I think history will show that they loaned too much money, too fast," he said. The IMF has raised [similar concerns about circular financing](/economy/imf-georgieva-ai-circular-financing-warning/).
+**Hidden borrowing.** Gensler, who also chaired the [Commodity Futures Trading Commission](https://www.cftc.gov/PressRoom) under President Obama, highlighted circular financing, where chipmakers invest in customers who then buy their chips, and complex off-balance-sheet structures. "I think history will show that they loaned too much money, too fast," he said. The [IMF](https://www.imf.org/en/News) has raised [similar concerns about circular financing](/economy/imf-georgieva-ai-circular-financing-warning/).
 
 ## The counter-arguments
 

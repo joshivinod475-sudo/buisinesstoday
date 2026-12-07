@@ -1,5 +1,5 @@
 // Structured data (schema.org) shared across pages.
-import { SITE, DESK } from '../site.config';
+import { SITE, BYLINE, AUTHOR } from '../site.config';
 import { MAIN_CATEGORIES } from './categories';
 
 const ORG_ID = `${SITE.url}/#organization`;
@@ -74,12 +74,29 @@ export function breadcrumbs(items: { name: string; url: string }[]) {
   };
 }
 
+/** The byline as schema.org data: a Person once the real author is set, otherwise the desk (an Organization). */
 export function author(name: string) {
-  if (name === DESK.name) {
-    const url = `${SITE.url}/author/${DESK.slug}/`;
-    return { '@type': 'Organization', '@id': `${url}#author`, name, url };
-  }
-  return { '@type': 'Person', name };
+  if (name !== BYLINE.name) return { '@type': 'Person', name };
+  const url = `${SITE.url}/author/${BYLINE.slug}/`;
+  if (!BYLINE.person) return { '@type': 'Organization', '@id': `${url}#author`, name, url };
+  return person();
+}
+
+/** Full Person record for the real author (used on articles and on the author page). */
+export function person() {
+  const url = `${SITE.url}/author/${BYLINE.slug}/`;
+  return {
+    '@type': 'Person',
+    '@id': `${url}#person`,
+    name: BYLINE.name,
+    url,
+    jobTitle: AUTHOR.role,
+    ...(BYLINE.bio ? { description: BYLINE.bio } : {}),
+    image: BYLINE.photo.startsWith('http') ? BYLINE.photo : `${SITE.url}${BYLINE.photo}`,
+    ...(AUTHOR.city ? { homeLocation: { '@type': 'Place', name: `${AUTHOR.city}, India` } } : {}),
+    ...(BYLINE.linkedin ? { sameAs: [BYLINE.linkedin] } : {}),
+    worksFor: { '@id': ORG_ID },
+  };
 }
 
 export const IDS = { ORG_ID, SITE_ID };

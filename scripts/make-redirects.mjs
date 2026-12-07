@@ -37,7 +37,13 @@ for (const { slug, path: top } of removed) {
   rules.push(`RewriteRule ^(articles|${top})/${slug}/?$ - [G,L]`);
 }
 
+// Once a real author is set in src/data/author.json, the old desk byline page points to them.
+const author = JSON.parse(await readFile('src/data/author.json', 'utf8'));
+if (author.name?.trim() && author.slug?.trim() && author.slug !== 'editorial-desk') {
+  rules.push(`RewriteRule ^author/editorial-desk/?$ /author/${author.slug}/ [L,R=301]`);
+}
+
 const htaccess = await readFile(HTACCESS, 'utf8');
 if (!htaccess.includes(MARKER)) throw new Error(`${HTACCESS} has no "${MARKER}" line`);
 await writeFile(HTACCESS, htaccess.replace(MARKER, `${MARKER}\n${rules.join('\n')}`));
-console.log(`redirects: ${rules.length - removed.length} old article address(es) redirected, ${removed.length} removed article(s) answer 410`);
+console.log(`redirects: ${rules.length - removed.length} old article or author address(es) redirected, ${removed.length} removed article(s) answer 410`);

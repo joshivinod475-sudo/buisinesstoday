@@ -44,7 +44,7 @@ The investigation concerns allegations, reported by The New York Times and the F
 
 ## What the filing says, and what it leaves out
 
-Listed US companies must report the departure of a chief executive to the Securities and Exchange Commission. [Nvidia's filing](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm) is brief.
+Listed US companies must report the departure of a chief executive to the [Securities and Exchange Commission](https://www.sec.gov/newsroom). [Nvidia's filing](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm) is brief.
 
 It confirms that Huang resigned from all three of his roles and that the board accepted the resignation "effective immediately" on 11 November. It names Kress, 59, as interim chief executive while the board searches for a successor, and Jones, 73, as chair.
 
@@ -95,7 +95,7 @@ Nvidia has a single class of shares, so Huang has no special voting rights. He i
 
 The Nvidia episode is a textbook case of what analysts call key-person risk: a company so closely tied to one individual that their departure changes how the market values it.
 
-India has many companies like that, led by founders or promoter families. Indian rules do ask for some protection. SEBI's listing regulations require boards to satisfy themselves that succession plans exist for directors and senior management. A proposal to force large companies to separate the roles of chairperson and managing director was made voluntary in 2022.
+India has many companies like that, led by founders or promoter families. Indian rules do ask for some protection. [SEBI](https://www.sebi.gov.in/)'s listing regulations require boards to satisfy themselves that succession plans exist for directors and senior management. A proposal to force large companies to separate the roles of chairperson and managing director was made voluntary in 2022.
 
 Rules only go so far. For anyone who owns shares, here or abroad, three questions are worth asking about a company:
 

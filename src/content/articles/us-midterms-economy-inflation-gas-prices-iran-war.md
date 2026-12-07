@@ -49,7 +49,7 @@ Headline numbers average out very different experiences. Higher-income household
 
 - **Congress changes hands.** Democrats will control both chambers, with investigations promised into issues from the [Nvidia–Huang affair](/tech/jensen-huang-senate-banking-testimony-lutnick-megaspeed/) to tariffs.
 - **States act on data centres.** New Democratic governors in Texas and elsewhere have proposed [tighter rules on data centre construction](/world/texas-election-data-centre-boom-democrats-ai-moratorium/).
-- **Inflation pressure remains.** The Federal Reserve is now expected to [raise interest rates in December](/markets/treasury-yields-fed-rate-hike-december-ai-inflation/).
+- **Inflation pressure remains.** The [Federal Reserve](https://www.federalreserve.gov/newsevents.htm) is now expected to [raise interest rates in December](/markets/treasury-yields-fed-rate-hike-december-ai-inflation/).
 
 ## Lessons beyond America
 

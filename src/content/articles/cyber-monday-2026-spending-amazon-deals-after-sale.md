@@ -15,7 +15,7 @@ The short answer: Amazon's official event has ended, but some discounts remain. 
 
 ## Key points
 
-- US consumers spent **$8.7 billion** online on Cyber Monday by 5 pm Eastern time, up **8.7%** on a year earlier, according to **Adobe Analytics**.
+- US consumers spent **$8.7 billion** online on Cyber Monday by 5 pm Eastern time, up **8.7%** on a year earlier, according to **[Adobe Analytics](https://business.adobe.com/resources/holiday-shopping-report.html)**.
 - Adobe projected full-day Cyber Monday spending of **$15.2 billion to $15.6 billion**, which would be the first US day above $15 billion. Its final figure had not been published at the time of writing.
 - Adobe expected the five days from Thanksgiving to Cyber Monday to bring in **$48.2 billion to $48.6 billion**, up about 9% to 10%.
 - Black Friday online spending reached about **$13.1 billion**, according to reports citing Adobe.

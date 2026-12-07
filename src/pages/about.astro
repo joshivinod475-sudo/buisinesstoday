@@ -1,28 +1,49 @@
 ---
 import Page from '../layouts/Page.astro';
-import { SITE } from '../site.config';
+import { SITE, AUTHOR, AUTHOR_READY, BYLINE } from '../site.config';
 import { categoryUrl } from '../lib/categories';
 import { getMenu } from '../lib/articles';
 
 const menu = await getMenu();
 ---
-<Page title="About us" description={`What ${SITE.name} covers, how we work and how to reach us.`}>
+<Page title="About us" description={`Who runs ${SITE.name}, why it exists, what it covers and how stories are chosen and checked.`}>
   <p><strong>{SITE.name}</strong> is an independent publication covering business, markets and money. Our goal is simple: explain what is happening in the economy and why it matters to you, in plain language.</p>
+
+  {AUTHOR_READY && (
+    <>
+      <h2>Who runs {SITE.name}</h2>
+      <p>{SITE.name} is run by <a href={`/author/${BYLINE.slug}/`} rel="author">{AUTHOR.name}</a>, {AUTHOR.role}{AUTHOR.city ? <>, from {AUTHOR.city}, India</> : null}. {AUTHOR.bio}</p>
+      {AUTHOR.linkedin && <p>You can find {AUTHOR.name} on <a href={AUTHOR.linkedin} rel="me noopener" target="_blank">LinkedIn</a>.</p>}
+    </>
+  )}
+
+  <h2>Why {SITE.name} exists</h2>
+  <p>Business news is often written for insiders. Decisions about interest rates, company results, regulation or global trade affect jobs, loans, savings and prices for ordinary readers, but the reporting rarely says how. {SITE.name} exists to close that gap: each story explains what happened, what the numbers mean, and what it means for readers in India.</p>
 
   <h2>What we cover</h2>
   <ul>{menu.map(({ cat }) => <li><a href={categoryUrl(cat)}>{cat.name}</a></li>)}</ul>
+  <p>We cover business, the economy, markets, banking, personal finance, startups and small businesses, the business side of technology and AI, and property market news. We do not publish celebrity, sports, entertainment, travel, health advice or website "review" content.</p>
 
-  <h2>Our editorial standards</h2>
+  <h2>How we choose stories</h2>
   <ul>
-    <li><strong>Accuracy first.</strong> We check facts against primary sources such as regulators, company filings and official statistics, and link to them wherever we can.</li>
-    <li><strong>Independence.</strong> Sponsored or partner content is always clearly labelled. Advertisers do not influence our editorial coverage.</li>
-    <li><strong>Full policy.</strong> Read our <a href="/editorial-standards/">editorial standards</a>.</li>
+    <li><strong>Relevance.</strong> We pick developments that move markets, change rules, or affect companies, jobs, prices and personal finances.</li>
+    <li><strong>A clear angle for readers.</strong> Every story has a section explaining what it means for India or for you.</li>
+    <li><strong>No duplicates.</strong> If we have already covered a story, we update the existing article and show an "Updated" date instead of publishing a new one.</li>
+  </ul>
+
+  <h2>How we check stories</h2>
+  <ul>
+    <li><strong>Primary sources first.</strong> We check facts against regulators, central banks, company filings and press releases, and official statistics, and we link to them in the article.</li>
+    <li><strong>At least two sources.</strong> Key figures are confirmed in more than one place where possible. Claims we cannot verify are left out or clearly labelled as reports or allegations.</li>
+    <li><strong>Original writing.</strong> We do not copy other publications' text. We write every story in our own words and add our own analysis.</li>
     <li><strong>Corrections.</strong> If we get something wrong, we fix it and note the correction on the article. Spotted an error? Email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</li>
+    <li><strong>Independence.</strong> Advertisers do not influence our coverage, and any sponsored content would be clearly labelled.</li>
     <li><strong>No advice.</strong> We explain; we do not tell you what to buy or sell. Please read our <a href="/disclaimer/">disclaimer</a>.</li>
   </ul>
+  <p>Read the full policy in our <a href="/editorial-standards/">editorial standards</a>.</p>
 
   <p>{SITE.name} is an independent website and is not affiliated with Business Today, the India Today Group, or any other publication or media group with a similar name.</p>
 
   <h2>Contact</h2>
-  <p>Story tips, feedback and partnership enquiries: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  <p>Story tips, corrections and feedback: use our <a href="/contact/">contact form</a> or email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
 </Page>

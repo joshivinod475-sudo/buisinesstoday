@@ -9,9 +9,9 @@ imageCredit: "The US Department of Labor's Frances Perkins Building in Washingto
 tags: ["US Jobs Report", "Nonfarm Payrolls", "Unemployment", "US Economy", "Federal Reserve", "Labour Market"]
 ---
 
-The US economy **lost 6,000 jobs** in November, according to the Bureau of Labor Statistics (BLS), a surprise drop after economists had expected solid gains. The **unemployment rate** edged down to **4.0%**, but mainly because fewer people were in the labour force.
+The US economy **lost 6,000 jobs** in November, according to the [Bureau of Labor Statistics](https://www.bls.gov/news.release/archives/empsit_12042026.htm) (BLS), a surprise drop after economists had expected solid gains. The **unemployment rate** edged down to **4.0%**, but mainly because fewer people were in the labour force.
 
-The report, released on Friday, 4 December, adds to signs that hiring has stalled, just as the Federal Reserve weighs its next move on interest rates.
+The report, released on Friday, 4 December, adds to signs that hiring has stalled, just as the [Federal Reserve](https://www.federalreserve.gov/newsevents.htm) weighs its next move on interest rates.
 
 ## Key points
 
