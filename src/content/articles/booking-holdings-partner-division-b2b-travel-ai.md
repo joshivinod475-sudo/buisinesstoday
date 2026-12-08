@@ -18,7 +18,7 @@ The new **Booking Partner Division** will begin operating in January, [CNBC](htt
 - The unit will sell travel inventory and technology to banks, airlines, online travel firms and other businesses that want to offer trips to their own customers.
 - Partners get access to more than 4.7 million properties, 33 million accommodation listings, over 500 airlines and over 200 car rental companies, according to the company.
 - Booking did not say how much the division is expected to contribute to revenue or profit.
-- Rival Expedia's B2B arm earned about a third of its revenue in 2025.
+- Rival [Expedia](https://www.sec.gov/Archives/edgar/data/0001324424/000132442426000059/earningsrelease-q32026.htm)'s B2B arm earned about a third of its revenue in 2025.
 
 ## What the division will do
 

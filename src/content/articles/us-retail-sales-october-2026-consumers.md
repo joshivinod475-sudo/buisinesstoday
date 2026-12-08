@@ -9,7 +9,7 @@ imageCredit: "A shopper in a home goods store. The image is illustrative. Photo:
 tags: ["Retail Sales", "US Economy", "Consumer Spending", "Inflation", "Holiday Shopping", "K-Shaped Economy"]
 ---
 
-US retail sales rose 0.2% in October, the weakest gain in three months, as Americans cut back on big purchases such as cars and furniture, Commerce Department data showed. Sales had risen 0.8% in September, when higher petrol prices pushed up spending.
+US retail sales rose 0.2% in October, the weakest gain in three months, as Americans cut back on big purchases such as cars and furniture, [Commerce Department](https://www.census.gov/retail/index.html) data showed. Sales had risen 0.8% in September, when higher petrol prices pushed up spending.
 
 Economists said the headline figure hides an economy that is still holding up. "The US consumer looks solid and is bending, not breaking, under the weight of higher energy prices," Michael Pearce, chief US economist at Oxford Economics, told [CNN](https://www.cnn.com/2026/11/17/economy/us-retail-sales-october).
 

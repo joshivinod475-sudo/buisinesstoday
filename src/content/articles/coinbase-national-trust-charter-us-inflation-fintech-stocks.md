@@ -9,7 +9,7 @@ imageCredit: "A Bitcoin token on a laptop keyboard. Photo: Satheesh Sankaran / W
 tags: ["Coinbase", "Fintech", "US Inflation", "Federal Reserve", "Crypto Regulation", "Mastercard", "Visa", "Robinhood"]
 ---
 
-Two very different stories pulled US fintech shares in opposite directions this week. Coinbase, the largest American crypto exchange, received final approval to run a federally chartered trust bank. At the same time, a third straight month of faster-than-expected inflation pushed investors to prepare for a US interest rate hike in December, which hurt companies that make their money from lending.
+Two very different stories pulled US fintech shares in opposite directions this week. [Coinbase](https://www.coinbase.com/blog/coinbase-launches-national-trust-company-with-federally-regulated-institutional-grade-custody-offering), the largest American crypto exchange, received final approval to run a federally chartered trust bank. At the same time, a third straight month of faster-than-expected inflation pushed investors to prepare for a US interest rate hike in December, which hurt companies that make their money from lending.
 
 Here is what happened, and why it matters beyond Wall Street.
 

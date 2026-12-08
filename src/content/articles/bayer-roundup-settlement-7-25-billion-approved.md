@@ -65,4 +65,4 @@ Glyphosate is widely used in India, especially on tea estates and in non-crop ar
 
 The case also shows the scale of risk that companies can inherit through acquisitions, a theme in other big deals, such as [CrowdStrike's reported talks to buy Zscaler](/tech/crowdstrike-zscaler-acquisition-talks/). Earlier this year, Novartis also had to explain [setbacks with a drug acquired in a large takeover](/healthcare/novartis-capital-markets-day-2026-peak-sales-outlook/).
 
-*This article is for information only and is not legal, medical or investment advice. It is based on the court's approval as reported by the Associated Press and on public statements by Bayer and lawyers in the case.*
+*This article is for information only and is not legal, medical or investment advice. It is based on the court's approval as reported by the [Associated Press](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/20/court-approves-725-billion-settlement-with-bayer-over-claims-roundup-weedkiller-caused-cancer) and on public statements by Bayer and lawyers in the case.*

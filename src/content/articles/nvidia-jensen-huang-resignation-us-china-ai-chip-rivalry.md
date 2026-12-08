@@ -9,7 +9,7 @@ imageCredit: "Nvidia's headquarters in Santa Clara, California. Photo: Coolcaesa
 tags: ["Nvidia", "Jensen Huang", "AI Chips", "US-China", "Export Controls", "Semiconductors", "APEC"]
 ---
 
-Nvidia, the company whose chips power most of the world's artificial intelligence, is without its founder-CEO for the first time in its history. Jensen Huang resigned on Thursday, 12 November, and the timing could hardly be more awkward: US President Donald Trump is due to meet Chinese President Xi Jinping in Shenzhen this week, with AI chips already one of the hardest issues between the two countries.
+[Nvidia](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm), the company whose chips power most of the world's artificial intelligence, is without its founder-CEO for the first time in its history. Jensen Huang resigned on Thursday, 12 November, and the timing could hardly be more awkward: US President Donald Trump is due to meet Chinese President Xi Jinping in Shenzhen this week, with AI chips already one of the hardest issues between the two countries.
 
 The resignation has turned a corporate crisis into a foreign policy one. Here is what is confirmed, what remains an allegation, and what could change for the chip trade.
 

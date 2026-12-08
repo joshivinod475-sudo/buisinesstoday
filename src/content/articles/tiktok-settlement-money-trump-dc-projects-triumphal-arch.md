@@ -11,7 +11,7 @@ tags: ["TikTok", "ByteDance", "Settlement", "Donald Trump", "Children's Privacy"
 
 The Trump administration is using money from legal settlements, including a **TikTok** case over **children's privacy**, to fund President Donald Trump's construction projects in Washington, according to news reports and officials.
 
-The Washington Post reported that **$300 million** paid by TikTok will go towards Trump's planned **triumphal arch** and other projects, according to [CNN](https://edition.cnn.com/2026/12/06/politics/white-house-tiktok-settlement-trump-renovation-projects).
+The [Washington Post](https://www.washingtonpost.com/politics/2026/12/06/officials-tap-300m-tiktok-settlement-pay-trumps-arch/) reported that **$300 million** paid by TikTok will go towards Trump's planned **triumphal arch** and other projects, according to [CNN](https://edition.cnn.com/2026/12/06/politics/white-house-tiktok-settlement-trump-renovation-projects).
 
 ## Key points
 

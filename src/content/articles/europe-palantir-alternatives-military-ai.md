@@ -11,7 +11,7 @@ tags: ["Palantir", "Defence Technology", "Europe", "NATO", "Military AI", "Digit
 
 European armed forces are trying to reduce their reliance on American software for some of their most sensitive work, and one company is at the centre of the effort: Palantir.
 
-The US firm's data and artificial intelligence platforms are used by the Pentagon, by Ukraine and by NATO. Several European governments now want an alternative of their own. The difficulty, Reuters reported on Monday, is that nothing built in Europe yet matches it.
+The US firm's data and artificial intelligence platforms are used by the Pentagon, by Ukraine and by NATO. Several European governments now want an alternative of their own. The difficulty, [Reuters](https://www.thestar.com.my/tech/tech-news/2026/11/16/europe-hunts-for-palantir-alternatives-as-militaries-seek-to-limit-us-dependence-) reported on Monday, is that nothing built in Europe yet matches it.
 
 ## Key points
 

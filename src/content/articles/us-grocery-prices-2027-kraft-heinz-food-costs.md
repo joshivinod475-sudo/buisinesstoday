@@ -15,7 +15,7 @@ US consumers are already cutting back on groceries, yet food prices could rise a
 
 - Shoppers bought **1.1% less** across dozens of grocery categories, excluding dairy, than a year earlier, while their spending rose **2.6%**, according to an analysis by financial services firm **Stifel** cited by [CNN](https://edition.cnn.com/2026/12/05/business/grocery-prices-food-companies).
 - Prices across those categories are roughly **35% higher** than in 2020, Stifel found.
-- **Kraft Heinz** expects its costs to rise by **more than 5%** next year and plans to raise prices in 2027. Its chief executive, Steve Cahillane, said 2027 would likely bring "more pricing, not less".
+- **[Kraft Heinz](https://www.sec.gov/Archives/edgar/data/0001637459/000163745926000078/ex991-erq32026.htm)** expects its costs to rise by **more than 5%** next year and plans to raise prices in 2027. Its chief executive, Steve Cahillane, said 2027 would likely bring "more pricing, not less".
 - The company says it absorbed about **80%** of higher costs this year.
 - Diesel averaged about **$6.35 a gallon** in October, up about 71% in a year, according to industry reports.
 

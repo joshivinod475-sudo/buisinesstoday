@@ -33,7 +33,7 @@ His comments make him the most senior former US regulator to warn publicly of an
 
 ## The counter-arguments
 
-- **Real demand.** Nvidia reported [revenue up more than 100% and raised its forecast](/markets/nvidia-q3-earnings-record-revenue-after-huang/), and says customers are still short of computing capacity.
+- **Real demand.** [Nvidia](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx) reported [revenue up more than 100% and raised its forecast](/markets/nvidia-q3-earnings-record-revenue-after-huang/), and says customers are still short of computing capacity.
 - **Productivity gains.** US [productivity rose 3.6% in the third quarter](/economy/us-productivity-q3-2026-ai-boom-workers/), a sign the investment may be starting to pay off.
 - **Strong buyers.** Much of the spending comes from very profitable companies such as Microsoft, Alphabet, Amazon and Meta, which can afford it from cash flow.
 

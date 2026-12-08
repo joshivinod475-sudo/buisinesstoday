@@ -24,7 +24,7 @@ To a passenger stuck at a gate 2,000 km from either town, that makes little sens
 
 Air traffic control in the US works in layers.
 
-**Towers** handle take-offs and landings at an airport. **Approach control** manages aircraft climbing away from or descending towards a busy area. Above about 10,000 feet, flights are handed to one of the country's **regional control centres**, each responsible for a large block of sky, experts told the Associated Press.
+**Towers** handle take-offs and landings at an airport. **Approach control** manages aircraft climbing away from or descending towards a busy area. Above about 10,000 feet, flights are handed to one of the country's **regional control centres**, each responsible for a large block of sky, experts told the [Associated Press](https://www.kctv5.com/2026/11/14/why-problem-ground-can-affect-flights-thousands-miles-away-among-other-issues/).
 
 There are 22 of these regional centres. An aircraft crossing the country passes from one to the next, and at every handover the two centres must exchange information about that flight.
 

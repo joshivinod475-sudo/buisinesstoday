@@ -10,7 +10,7 @@ imageCredit: "A sign outside Nvidia's offices in Santa Clara, California. Photo:
 tags: ["Nvidia", "Jensen Huang", "Elon Musk", "Corporate Governance", "Shareholder Activism", "Silicon Valley"]
 ---
 
-Four days after Jensen Huang resigned as chief executive of Nvidia, a campaign to bring him back has drawn in some of the best-known names in technology.
+Four days after Jensen Huang resigned as chief executive of [Nvidia](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm), a campaign to bring him back has drawn in some of the best-known names in technology.
 
 An online petition called "Stand with Jensen" had nearly 180,000 signatures by Sunday, [CNBC](https://www.cnbc.com/2026/11/16/nvidia-jensen-huang-return-tech.html) reported. Elon Musk said he had signed it. Two of Nvidia's large shareholders have written to the board asking it to keep the option of his return open.
 

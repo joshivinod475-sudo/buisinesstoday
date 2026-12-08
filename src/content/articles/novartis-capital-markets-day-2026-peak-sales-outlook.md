@@ -9,7 +9,7 @@ imageCredit: "The Novartis Pavillon on the company's campus in Basel, Switzerlan
 tags: ["Novartis", "Pharmaceuticals", "Kesimpta", "Leqvio", "Patent Expiry", "Healthcare Stocks"]
 ---
 
-Novartis raised its forecast for peak sales of three of its biggest growth drugs to a combined $18 billion, up from $14 billion, at an investor event on Thursday. But its shares fell 2.4% in Swiss trading, as investors focused on a slightly more cautious longer-term growth outlook.
+[Novartis](https://www.novartis.com/news/media-releases/novartis-projects-5-cc1-sales-cagr-through-2031-and-sustained-mid-single-digit-growth-over-long-term) raised its forecast for peak sales of three of its biggest growth drugs to a combined $18 billion, up from $14 billion, at an investor event on Thursday. But its shares fell 2.4% in Swiss trading, as investors focused on a slightly more cautious longer-term growth outlook.
 
 ## Key points
 

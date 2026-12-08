@@ -2,7 +2,8 @@
 // Contact form handler for /contact/. Sends the message to the site's email
 // address with the visitor's address as Reply-To, then returns to the form.
 // Keep the recipient in sync with `email` in src/site.config.ts.
-$to = 'contact@buisinesstoday.com';
+// Delivered to the site mailbox and, as a backup, to the owner's Gmail.
+$to = 'contact@buisinesstoday.com, aman.etherial1995@gmail.com';
 $site = 'Buisinesstoday';
 $back = '/contact/';
 

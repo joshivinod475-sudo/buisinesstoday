@@ -23,7 +23,7 @@ Customers had also reported problems with Truist, PNC and Capital One. All three
 ## Key points
 
 - Reports of problems began on Monday morning and rose sharply in the afternoon, US time.
-- Chase had the most complaints: nearly 4,800 on the tracking site Downdetector by 2 pm Eastern time, CBS News reported.
+- Chase had the most complaints: nearly 4,800 on the tracking site Downdetector by 2 pm Eastern time, [CBS News](https://www.cbsnews.com/news/banks-online-service-outages-jpmorgan-chase-bank-of-america-wells-fargo/) reported.
 - Customers of Bank of America, U.S. Bank, Wells Fargo, Capital One and Truist also reported problems, as did users of the payment service Zelle.
 - Chase said the fault was "a software bug in on-premise hardware systems". The other banks said their own systems were working.
 
