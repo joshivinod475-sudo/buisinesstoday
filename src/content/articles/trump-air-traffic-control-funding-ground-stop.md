@@ -20,7 +20,7 @@ In a second post he blamed his predecessor, saying the Biden administration had 
 ## Key points
 
 - Trump had said little about the ground stop for two days after it began on Friday afternoon.
-- Congress approved $12.5 billion for the FAA last year. The administration says it needs about $30 billion more.
+- Congress approved $12.5 billion for the [FAA](https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers) last year. The administration says it needs about $30 billion more.
 - Officials say the failure happened while a contractor was replacing old cabling. The exact cause is still under investigation.
 - The request lands as Democrats prepare to take control of Congress in January.
 

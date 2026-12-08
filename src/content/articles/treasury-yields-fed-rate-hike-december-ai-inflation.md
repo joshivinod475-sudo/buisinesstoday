@@ -11,7 +11,7 @@ tags: ["Treasury Yields", "Federal Reserve", "Interest Rates", "Inflation", "Bon
 
 US government borrowing costs edged higher on Thursday, with the yield on the 10-year Treasury note at about 5.09%, as investors weighed new economic data and minutes from the [Federal Reserve](https://www.federalreserve.gov/newsevents.htm)'s October meeting that pointed towards an interest rate rise in December.
 
-Traders now put the chance of a quarter-point rate rise at the Fed's 8–9 December meeting at 95%, according to CME Group's FedWatch tool, CNBC reported.
+Traders now put the chance of a quarter-point rate rise at the Fed's 8–9 December meeting at 95%, according to CME Group's FedWatch tool, [CNBC](https://www.cnbc.com/2026/11/19/us-treasury-yields-investors-us-economy.html) reported.
 
 ## Key points
 

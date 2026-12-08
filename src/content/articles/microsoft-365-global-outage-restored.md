@@ -26,7 +26,7 @@ In its statement, Microsoft said the incident "was introduced by an issue during
 
 In plain terms: the company had expanded part of its network some time earlier, and that work contained a fault that stayed hidden until a later change exposed it.
 
-Reports citing Bloomberg said the problem mainly hit Exchange Online, the service behind Outlook email and calendars, and that the systems handling mail ran short of resources as they were brought back. That would explain why recovery was gradual. Microsoft apologised on Friday and said restoring services had taken longer than expected.
+Reports citing [Bloomberg](https://www.bloomberg.com/news/articles/2026-11-13/microsoft-says-making-progress-fixing-one-of-its-longest-outages) said the problem mainly hit Exchange Online, the service behind Outlook email and calendars, and that the systems handling mail ran short of resources as they were brought back. That would explain why recovery was gradual. Microsoft apologised on Friday and said restoring services had taken longer than expected.
 
 The company said the outage was "not related to cyber" and was not caused by AI agents, and that there was "no indication" of malicious activity. It has promised a full account in a post-incident report, so the details so far should be treated as preliminary.
 

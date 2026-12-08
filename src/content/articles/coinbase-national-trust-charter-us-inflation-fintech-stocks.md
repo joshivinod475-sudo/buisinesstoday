@@ -15,7 +15,7 @@ Here is what happened, and why it matters beyond Wall Street.
 
 ## Key points
 
-- Coinbase said on 9 November that the US Office of the Comptroller of the Currency (OCC) had given final approval for Coinbase National Trust Company.
+- Coinbase said on 9 November that the US [Office of the Comptroller of the Currency](https://www.occ.gov/topics/charters-and-licensing/interpretations-and-actions/2026/cd1370.pdf) (OCC) had given final approval for Coinbase National Trust Company.
 - The charter covers custody, meaning safekeeping of digital assets. It does not let Coinbase take deposits or make loans.
 - US consumer prices rose 0.4% in October, above the 0.3% economists expected.
 - Lenders SoFi and Affirm fell for a second week. Card networks Mastercard and Visa rose for a sixth.

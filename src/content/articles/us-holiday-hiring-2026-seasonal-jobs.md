@@ -11,7 +11,7 @@ tags: ["Holiday Hiring", "Seasonal Jobs", "US Jobs", "Labour Market", "Retail", 
 
 Early signs point to a stronger holiday hiring season in the United States than last year, but the jobs on offer, and who gets them, are changing.
 
-Seasonal job postings on the jobs site Indeed were running about 10% ahead of last year and 7% above 2019 levels as of September, CNN reported. Seasonal hiring announcements tracked by the outplacement firm Challenger, Gray & Christmas were up 26% through October from last year's record low.
+Seasonal job postings on the jobs site Indeed were running about 10% ahead of last year and 7% above 2019 levels as of September, [CNN](https://www.cnn.com/2026/11/17/economy/us-holiday-hiring-jobseeking-callout) reported. Seasonal hiring announcements tracked by the outplacement firm Challenger, Gray & Christmas were up 26% through October from last year's record low.
 
 ## Key points
 

@@ -11,7 +11,7 @@ tags: ["C.H. Robinson", "AI Agents", "Logistics", "Supply Chain", "Productivity"
 
 Most companies experimenting with artificial intelligence are still running pilots. C.H. Robinson, one of the world's largest freight brokers, says it is past that stage.
 
-The 120-year-old American company says it has put "hundreds" of AI agents to work across its operations and that productivity has risen by 65% as a result. It set out the case this week in an article it paid to place on the technology site TechCrunch.
+The 120-year-old American company says it has put "hundreds" of AI agents to work across its operations and that productivity has risen by 65% as a result. It set out the case this week in an article it paid to place on the technology site [TechCrunch](https://techcrunch.com/sponsor/c-h-robinson/what-happens-when-ai-operates-effectively-at-scale-across-a-company/).
 
 Paid articles deserve careful reading, so we checked the claims against the company's published financial results. Some are supported by its filings. Others are the company's own figures and cannot be verified from outside.
 

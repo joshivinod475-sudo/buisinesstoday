@@ -34,7 +34,7 @@ All of this depends on a communications network that AP described as "one of the
 
 A storm or a power cut usually affects one airport or one region. Friday's fault was different because it sat in the shared network.
 
-Transportation Secretary Sean Duffy said a contractor was replacing old copper lines with fibre-optic cable. After a router was switched on in Arkansas, a problem appeared at a facility in Texas and cascaded. The FAA said the result was "intermittent" communications and gaps in radar coverage. According to AP, unstable radio frequencies affected up to 17 of the 22 regional centres.
+Transportation Secretary Sean Duffy said a contractor was replacing old copper lines with fibre-optic cable. After a router was switched on in Arkansas, a problem appeared at a facility in Texas and cascaded. The [FAA](https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers) said the result was "intermittent" communications and gaps in radar coverage. According to AP, unstable radio frequencies affected up to 17 of the 22 regional centres.
 
 John Hansman, a professor of aeronautics at the Massachusetts Institute of Technology, told AP the failure was not a local one and "propagated around the country".
 

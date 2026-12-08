@@ -9,7 +9,7 @@ imageCredit: "Holiday decorations in a shopping mall. The image is illustrative.
 tags: ["Gen Z", "Millennials", "Holiday Shopping", "Consumer Spending", "Deloitte", "Luxury"]
 ---
 
-Younger Americans are expected to drive about half of all holiday spending this year. **Gen Z** shoppers plan to spend an average of **$1,282**, up almost **51%** from last year, according to a survey by consulting firm **Deloitte**. **Millennials** plan to spend **$2,082**, up 17%.
+Younger Americans are expected to drive about half of all holiday spending this year. **Gen Z** shoppers plan to spend an average of **$1,282**, up almost **51%** from last year, according to a survey by consulting firm **[Deloitte](https://www.deloitte.com/us/en/about/press-room/deloitte-holiday-spending-set-to-increase.html)**. **Millennials** plan to spend **$2,082**, up 17%.
 
 Older shoppers, by contrast, are cutting back.
 

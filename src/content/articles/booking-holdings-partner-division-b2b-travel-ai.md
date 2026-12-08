@@ -11,7 +11,7 @@ tags: ["Booking Holdings", "Agoda", "Expedia", "Online Travel", "B2B", "Artifici
 
 Booking Holdings, owner of Booking.com, Agoda and Priceline, is combining two of its business-to-business travel operations into a new unit, betting that a single partner platform can drive growth as artificial intelligence changes how people plan and book trips.
 
-The new **Booking Partner Division** will begin operating in January, CNBC reported. It brings together Booking.com Strategic Partnerships and Rocket Travel by Agoda, and will be led by Agoda chief executive Omri Morgenshtern.
+The new **Booking Partner Division** will begin operating in January, [CNBC](https://www.cnbc.com/2026/11/18/booking-holdings-enterprise.html) reported. It brings together Booking.com Strategic Partnerships and Rocket Travel by Agoda, and will be led by Agoda chief executive Omri Morgenshtern.
 
 ## Key points
 

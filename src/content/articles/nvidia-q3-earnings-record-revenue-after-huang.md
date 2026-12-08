@@ -11,7 +11,7 @@ tags: ["Nvidia", "Earnings", "Colette Kress", "AI Chips", "Stock Market", "Jense
 
 Nvidia reported results well above Wall Street's expectations on Tuesday and raised its growth forecast, in its first earnings report since co-founder Jensen Huang resigned as chief executive last week.
 
-Revenue for the third quarter of its 2027 financial year, which ended in late October, was $115.84 billion, more than double the $57 billion of a year earlier. Analysts had expected $109.10 billion, according to LSEG data cited by CNBC. The shares rose more than 3% in after-hours trading.
+Revenue for the third quarter of its 2027 financial year, which ended in late October, was $115.84 billion, more than double the $57 billion of a year earlier. Analysts had expected $109.10 billion, according to LSEG data cited by [CNBC](https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html). The shares rose more than 3% in after-hours trading.
 
 ## Key points
 

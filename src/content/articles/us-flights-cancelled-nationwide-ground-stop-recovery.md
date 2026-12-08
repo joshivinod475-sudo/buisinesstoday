@@ -10,7 +10,7 @@ imageCredit: "File photo: a departures board showing cancelled flights at Toront
 tags: ["US Flights", "FAA", "Ground Stop", "Airlines", "Air Travel", "Flight Cancellations"]
 ---
 
-Air travel across the United States is still recovering after the Federal Aviation Administration (FAA) halted every departure in the country on Friday, 13 November.
+Air travel across the United States is still recovering after the Federal Aviation Administration ([FAA](https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers)) halted every departure in the country on Friday, 13 November.
 
 The order, known as a nationwide ground stop, lasted a little more than four hours. Its effects have lasted days. Airlines cancelled thousands of flights on Friday and Saturday and were still cancelling on Sunday as they moved aircraft and crews back to where they needed to be.
 
@@ -39,7 +39,7 @@ Federal auditors have warned for more than 15 years that upgrades to the FAA's t
 
 ## Update, 16 November: the final count
 
-About 18,000 US flights were cancelled between Friday and Monday morning, according to the tracking service FlightAware, CNBC reported. Hundreds of thousands of travellers were stranded. Bad weather on Thursday and Friday added to the disruption.
+About 18,000 US flights were cancelled between Friday and Monday morning, according to the tracking service FlightAware, [CNBC](https://www.cnbc.com/2026/11/15/flight-delays-ground-faa-stop.html) reported. Hundreds of thousands of travellers were stranded. Bad weather on Thursday and Friday added to the disruption.
 
 By Monday the system was close to normal, with nearly 300 cancellations and about 1,000 delays, a fraction of Sunday's figures.
 

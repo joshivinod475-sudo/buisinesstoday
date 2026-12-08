@@ -9,7 +9,7 @@ imageCredit: "The Eisenhower Executive Office Building, next to the White House.
 tags: ["Cybersecurity", "National Cyber Director", "Jay Clayton", "Kirsten Davies", "White House", "US Government"]
 ---
 
-Director of National Intelligence Jay Clayton has been chosen to serve as acting national cyber director while the Trump administration's permanent nominee awaits Senate confirmation, a White House official told CNBC on Monday. The official asked not to be named because the decision had not been announced.
+Director of National Intelligence Jay Clayton has been chosen to serve as acting national cyber director while the Trump administration's permanent nominee awaits Senate confirmation, a White House official told [CNBC](https://www.cnbc.com/2026/11/23/jay-clayton-cyber-director-kirsten-davies-trump.html) on Monday. The official asked not to be named because the decision had not been announced.
 
 Last week, the White House said President Donald Trump had picked Kirsten Davies, the Pentagon's chief information officer, to lead the Office of the National Cyber Director. She would replace Sean Cairncross, who was confirmed in August 2025.
 

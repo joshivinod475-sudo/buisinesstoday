@@ -30,7 +30,7 @@ The three-way meeting is set for Thursday. China's foreign ministry has said it 
 
 ## Update, 16 November: China confirms the three-way meeting
 
-China's foreign ministry has confirmed that Xi Jinping will meet Vladimir Putin and Donald Trump in Shenzhen on Thursday, CNBC reported. Moscow and the White House had already announced it. Trump has left Washington for the four-day trip.
+China's foreign ministry has confirmed that Xi Jinping will meet Vladimir Putin and Donald Trump in Shenzhen on Thursday, [CNBC](https://www.cnbc.com/2026/11/16/trump-xi-putin-ukraine-nuclear-tariffs-russia-iran-.html) reported. Moscow and the White House had already announced it. Trump has left Washington for the four-day trip.
 
 What each side wants to discuss differs:
 

@@ -13,7 +13,7 @@ Nvidia has reinstated Jensen Huang as chief executive, 11 days after he resigned
 
 The board announced on Monday, 23 November, that it had voted unanimously to bring him back after "a series of discussions and meetings" with him. The decision reversed the board's position of 17 November, when new chair Harvey Jones rejected calls for Huang's return.
 
-President Donald Trump said he had personally intervened. "I made the deal," he told CNBC.
+President Donald Trump said he had personally intervened. "I made the deal," he told [CNBC](https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang.html).
 
 ## Key points
 

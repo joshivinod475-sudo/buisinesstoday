@@ -11,7 +11,7 @@ tags: ["Apple", "AI in Healthcare", "Health Apps", "OpenEvidence", "Digital Heal
 
 Apple has released an app whose purpose is research: to find out what happens when ordinary people ask an artificial intelligence system about their health.
 
-The Apple Health AI Usage Study, announced on 15 November, lets participants ask medical questions and receive answers drawn from clinical journals. In return, they rate the answers and fill in surveys. Apple hopes to enrol up to 200,000 people over more than a year, TechCrunch reported.
+The Apple Health AI Usage Study, announced on 15 November, lets participants ask medical questions and receive answers drawn from clinical journals. In return, they rate the answers and fill in surveys. Apple hopes to enrol up to 200,000 people over more than a year, [TechCrunch](https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/) reported.
 
 It is a cautious move from a company that has so far kept generative AI out of its Health app, and it comes as rivals move faster.
 

@@ -9,7 +9,7 @@ imageCredit: "Hangzhou, home of DeepSeek, seen across West Lake. Photo: Yinweich
 tags: ["DeepSeek", "Liang Wenfeng", "China AI", "Startup Funding", "Billionaires", "Artificial Intelligence"]
 ---
 
-DeepSeek founder Liang Wenfeng's fortune has climbed 45% to $55 billion after the Chinese artificial intelligence startup completed its latest fundraising, according to the Bloomberg Billionaires Index. That makes him the world's richest creator of AI models.
+DeepSeek founder Liang Wenfeng's fortune has climbed 45% to $55 billion after the Chinese artificial intelligence startup completed its latest fundraising, according to the [Bloomberg Billionaires Index](https://www.bloomberg.com/news/articles/2026-11-23/deepseek-founder-is-worth-55-billion-after-latest-fundraising). That makes him the world's richest creator of AI models.
 
 DeepSeek raised roughly 100 billion yuan, about $15 billion, according to people familiar with the matter cited by Bloomberg, giving it an implied valuation of about $86 billion. Investors in the round included Chinese industrial tycoons.
 

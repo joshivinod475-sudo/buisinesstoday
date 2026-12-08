@@ -47,4 +47,4 @@ Nvidia had already reported [record quarterly revenue and raised its forecast](/
 
 For Indian investors who own Nvidia through US stocks or international funds, the episode is a reminder that single-stock exposure can swing by double-digit percentages in a day.
 
-*This article is for information only and is not investment advice. Share price moves are as reported by CNBC.*
+*This article is for information only and is not investment advice. Share price moves are as reported by [CNBC](https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html).*

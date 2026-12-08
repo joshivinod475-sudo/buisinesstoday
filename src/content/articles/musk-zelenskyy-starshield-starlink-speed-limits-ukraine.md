@@ -51,4 +51,4 @@ For SpaceX, the episode shows the risk of mixing commercial and military busines
 
 For countries, the lesson is about dependence. Several governments are now funding their own satellite networks so that critical military communications do not rely on a single foreign company.
 
-*This article is based on Elon Musk's public remarks reported by CNBC, and on earlier reporting by The Wall Street Journal. The claims made by Musk and by Ukrainian officials have not been independently verified.*
+*This article is based on Elon Musk's public remarks reported by [CNBC](https://www.cnbc.com/2026/11/19/elon-musk-zelenskyy-starshield-ukraine.html), and on earlier reporting by The Wall Street Journal. The claims made by Musk and by Ukrainian officials have not been independently verified.*

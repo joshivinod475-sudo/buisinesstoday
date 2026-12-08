@@ -11,7 +11,7 @@ tags: ["Retail Sales", "US Economy", "Consumer Spending", "Inflation", "Holiday 
 
 US retail sales rose 0.2% in October, the weakest gain in three months, as Americans cut back on big purchases such as cars and furniture, Commerce Department data showed. Sales had risen 0.8% in September, when higher petrol prices pushed up spending.
 
-Economists said the headline figure hides an economy that is still holding up. "The US consumer looks solid and is bending, not breaking, under the weight of higher energy prices," Michael Pearce, chief US economist at Oxford Economics, told CNN.
+Economists said the headline figure hides an economy that is still holding up. "The US consumer looks solid and is bending, not breaking, under the weight of higher energy prices," Michael Pearce, chief US economist at Oxford Economics, told [CNN](https://www.cnn.com/2026/11/17/economy/us-retail-sales-october).
 
 ## Key points
 

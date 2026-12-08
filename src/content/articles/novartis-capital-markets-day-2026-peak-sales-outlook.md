@@ -50,4 +50,4 @@ Narasimhan defended the company's acquisition strategy, saying investors had dif
 
 **For India**, patent expiries are an opportunity. Indian generic drugmakers are among the world's largest suppliers of copies of medicines that lose patent protection, especially in the US market. Drugs such as Kisqali reaching the end of their patent life later this decade are the kind of products Indian companies prepare for years in advance.
 
-*This article is for information only and is not investment advice. It is based on Novartis's statements at its investor event as reported by CNBC.*
+*This article is for information only and is not investment advice. It is based on Novartis's statements at its investor event as reported by [CNBC](https://www.cnbc.com/2026/11/19/novartis-stock-cmd-2026-ceo.html).*

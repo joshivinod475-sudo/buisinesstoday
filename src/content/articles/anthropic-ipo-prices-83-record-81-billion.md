@@ -10,7 +10,7 @@ imageCredit: "The Nasdaq MarketSite studio in New York. The image is illustrativ
 tags: ["Anthropic IPO", "IPO", "Nasdaq", "Artificial Intelligence", "Stock Market", "AI Stocks"]
 ---
 
-Anthropic, the artificial intelligence company behind the Claude models, priced its initial public offering at $83 a share, above its marketed range of $70 to $78. Selling around 980 million shares, it raised about $81.3 billion, the largest IPO on record, overtaking SpaceX's listing in June, CNBC reported.
+Anthropic, the artificial intelligence company behind the Claude models, priced its initial public offering at $83 a share, above its marketed range of $70 to $78. Selling around 980 million shares, it raised about $81.3 billion, the largest IPO on record, overtaking SpaceX's listing in June, [CNBC](https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html) reported.
 
 The shares are due to begin trading on Nasdaq on Thursday under the ticker "ANT". At the offer price, Anthropic's fully diluted market value is around $1.5 trillion.
 
@@ -58,7 +58,7 @@ Indian investors can buy US shares through the Liberalised Remittance Scheme, wh
 ## The risks
 
 - **Valuation.** At around $1.5 trillion, the price assumes years of very fast growth.
-- **Bubble warnings.** Former SEC chair Gary Gensler told CNN this week that AI is "already a bubble" likely to cause a recession before 2028. We cover his argument in [our report on Gensler's warning](/economy/gensler-ai-bubble-recession-warning/). Investor Steve Eisman said the IPO was "not important anymore" to the wider market.
+- **Bubble warnings.** Former SEC chair Gary Gensler told [CNN](https://www.cnn.com/2026/11/16/economy/ai-bubble-anthropic-ipo-recession) this week that AI is "already a bubble" likely to cause a recession before 2028. We cover his argument in [our report on Gensler's warning](/economy/gensler-ai-bubble-recession-warning/). Investor Steve Eisman said the IPO was "not important anymore" to the wider market.
 - **Rates.** US Treasury yields are above 5% and the [Federal Reserve](https://www.federalreserve.gov/newsevents.htm) is expected to [raise interest rates in December](/markets/treasury-yields-fed-rate-hike-december-ai-inflation/), which tends to weigh on expensive growth stocks.
 - **Control.** Anthropic's founders hold shares with extra voting rights, so public shareholders have limited say.
 

@@ -11,7 +11,7 @@ tags: ["Methane", "Climate Change", "Oil and Gas", "EPA", "Satellites", "Energy 
 
 Two satellites circle the Earth about 16 times a day, photographing the planet in search of an invisible, odourless gas: methane. Run by imaging company Planet Labs and the non-profit [Carbon Mapper](https://carbonmapper.org/), they hunt for "super-emitters", the relatively small number of sites, from oil and gas wells to landfills, that release a large share of methane pollution.
 
-The technology is getting better just as some governments step back from regulation. The Trump administration has proposed weakening US methane rules for the oil and gas industry, and the European Parliament has voted to delay rules on methane from imported fossil fuels, CNN reported.
+The technology is getting better just as some governments step back from regulation. The Trump administration has proposed weakening US methane rules for the oil and gas industry, and the European Parliament has voted to delay rules on methane from imported fossil fuels, [CNN](https://www.cnn.com/2026/11/10/climate/methane-super-pollutant-tracking) reported.
 
 ## Key points
 

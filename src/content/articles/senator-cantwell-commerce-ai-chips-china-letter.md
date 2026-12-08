@@ -31,7 +31,7 @@ She makes three specific points, according to Reuters.
 
 **Delay.** The department, she says, did not act on repeated warnings from other parts of the government.
 
-**The Megaspeed inquiry.** Cantwell says Commerce suspended a probe into Megaspeed, according to Reuters. CNBC's account is more cautious: it cites a New York Times report of 9 November alleging that the department may have slow-walked the investigation. US authorities have been examining whether the company helped Chinese customers obtain Nvidia chips that are subject to export controls, the Times reported in October 2025.
+**The Megaspeed inquiry.** Cantwell says Commerce suspended a probe into Megaspeed, according to Reuters. [CNBC](https://www.cnbc.com/2026/11/16/cantwell-lutnick-ai-chip-china.html)'s account is more cautious: it cites a New York Times report of 9 November alleging that the department may have slow-walked the investigation. US authorities have been examining whether the company helped Chinese customers obtain Nvidia chips that are subject to export controls, the Times reported in October 2025.
 
 **Conflicts.** She says financial conflicts raise "serious questions" about whether business interests were put ahead of national security, and she singles out the fee the administration collects on some chip exports.
 

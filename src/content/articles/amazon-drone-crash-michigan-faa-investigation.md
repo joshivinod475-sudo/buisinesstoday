@@ -11,7 +11,7 @@ tags: ["Amazon", "Drone Delivery", "Prime Air", "FAA", "E-commerce", "Logistics"
 
 The US Federal Aviation Administration is investigating a crash involving an Amazon delivery drone near Detroit, Michigan. Amazon said no one was injured.
 
-On Friday, one of Amazon's MK30 drones "landed on a resident's garage" during a delivery in Huntington Woods, a suburb north of Detroit, Amazon spokesperson Jack Stelzner told CNBC. A preliminary FAA report says the drone "struck a fiber cable, a residential garage, and became entangled in power lines during takeoff."
+On Friday, one of Amazon's MK30 drones "landed on a resident's garage" during a delivery in Huntington Woods, a suburb north of Detroit, Amazon spokesperson Jack Stelzner told [CNBC](https://www.cnbc.com/2026/11/23/amazon-drone-crash-michigan-faa-investigation.html). A preliminary FAA report says the drone "struck a fiber cable, a residential garage, and became entangled in power lines during takeoff."
 
 ## Key points
 

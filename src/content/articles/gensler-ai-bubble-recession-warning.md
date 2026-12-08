@@ -9,7 +9,7 @@ imageCredit: "A Wall Street sign in New York. Photo: Benoît Prieur / Wikimedia 
 tags: ["AI Bubble", "Gary Gensler", "Recession", "Stock Market", "Artificial Intelligence", "Debt"]
 ---
 
-The artificial intelligence boom is a bubble that is likely to burst and cause a US recession before the 2028 presidential election, former [Securities and Exchange Commission](https://www.sec.gov/newsroom) chair Gary Gensler told CNN.
+The artificial intelligence boom is a bubble that is likely to burst and cause a US recession before the 2028 presidential election, former [Securities and Exchange Commission](https://www.sec.gov/newsroom) chair Gary Gensler told [CNN](https://www.cnn.com/2026/11/16/economy/ai-bubble-anthropic-ipo-recession).
 
 "It's already a bubble," said Gensler, who led the SEC from 2021 to 2025 and now teaches at MIT. "The only question is if it's a soft recession or something more dramatic."
 

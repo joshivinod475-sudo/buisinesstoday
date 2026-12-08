@@ -66,4 +66,4 @@ The same principles apply to companies holding customer data:
 
 The breach also comes in a week of big moves in the security industry, including reports that [CrowdStrike is in talks to buy Zscaler](/tech/crowdstrike-zscaler-acquisition-talks/). For individuals, the advice is to watch for scams that use leaked data to sound official. Our report on [fake video-call scams flagged by the FBI](/tech/facestealer-fake-video-call-scam-fbi-warning/) shows how criminals exploit such information.
 
-*This article is based on reports by CNBC, CNN and MS NOW, and on President Trump's interview with Fox News. The FBI has not publicly confirmed the scope of the breach. We will update it as more information becomes available.*
+*This article is based on reports by [CNBC](https://www.cnbc.com/2026/11/21/trump-fbi-database-hack.html), CNN and MS NOW, and on President Trump's interview with Fox News. The FBI has not publicly confirmed the scope of the breach. We will update it as more information becomes available.*

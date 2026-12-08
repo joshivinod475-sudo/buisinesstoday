@@ -9,7 +9,7 @@ imageCredit: "Taipei 101 and the Taipei skyline. Photo: CEphoto, Uwe Aranas / Wi
 tags: ["Jensen Huang", "Taiwan", "Nvidia", "Semiconductors", "TSMC", "Asia Markets"]
 ---
 
-People in Taiwan were shocked when Jensen Huang resigned as Nvidia's chief executive. Now that he has been reinstated, some in his birthplace say the decision is justified, because they see him as indispensable to the company and to the AI industry, the Associated Press reported from Taipei.
+People in Taiwan were shocked when Jensen Huang resigned as Nvidia's chief executive. Now that he has been reinstated, some in his birthplace say the decision is justified, because they see him as indispensable to the company and to the AI industry, the [Associated Press](https://www.yourvalley.net/stories/some-in-jensen-huangs-native-taiwan-welcome-his-return-to-nvidia-despite-scandal,743687) reported from Taipei.
 
 "He is still needed. Look at the stock market," said Jane Hsieh, owner of a tofu pudding shop in Taipei that Huang has visited. "There is no substitute. He is the man."
 

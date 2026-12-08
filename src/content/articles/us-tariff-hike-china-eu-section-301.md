@@ -9,7 +9,7 @@ imageCredit: "File photo: container lorries at the port of Tianjin, China. Photo
 tags: ["Tariffs", "Section 301", "US-China Trade", "European Union", "Trade Policy", "Donald Trump"]
 ---
 
-The United States is preparing to announce higher tariffs on goods from China, the European Union and more than a dozen other economies, possibly as soon as Tuesday, Bloomberg reported, citing a person familiar with the matter. The move is meant to replace tariffs that the Supreme Court struck down earlier this year.
+The United States is preparing to announce higher tariffs on goods from China, the European Union and more than a dozen other economies, possibly as soon as Tuesday, [Bloomberg](https://www.bloomberg.com/news/articles/2026-11-24/us-readies-tariff-hike-on-china-eu-goods-as-soon-as-tuesday) reported, citing a person familiar with the matter. The move is meant to replace tariffs that the Supreme Court struck down earlier this year.
 
 The new duties are expected to target economies accused of hurting American industry by subsidising their own manufacturers and producing more than markets need.
 

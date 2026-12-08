@@ -31,7 +31,7 @@ Sacha Haworth, head of The Tech Oversight Project, said the episode reinforced t
 
 ## Trump's case
 
-Trump argues that Huang is essential to Nvidia and that his absence was hurting both the stock market and the US position against China in the race for technology leadership. "I'm doing it for the country," he told CNBC. He said the government had no evidence that Huang had broken any law. We set out the details in our report on [how Nvidia reinstated Huang](/tech/nvidia-reinstates-jensen-huang-ceo-investigations/).
+Trump argues that Huang is essential to Nvidia and that his absence was hurting both the stock market and the US position against China in the race for technology leadership. "I'm doing it for the country," he told [CNBC](https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang-reinstatement-cnbc-interview-transcript.html). He said the government had no evidence that Huang had broken any law. We set out the details in our report on [how Nvidia reinstated Huang](/tech/nvidia-reinstates-jensen-huang-ceo-investigations/).
 
 ## Why AI is becoming a 2028 issue
 

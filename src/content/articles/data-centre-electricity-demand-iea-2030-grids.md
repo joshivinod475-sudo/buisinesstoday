@@ -61,4 +61,4 @@ The agency projects renewable power will grow 85% more in the next decade than i
 
 For the inflation side of the AI build-out, see our report on [why the Fed sees AI as an inflation risk](/markets/treasury-yields-fed-rate-hike-december-ai-inflation/).
 
-*This article is based on the International Energy Agency's projections as reported by CNBC. Scenario figures are not forecasts.*
+*This article is based on the International Energy Agency's projections as reported by [CNBC](https://www.cnbc.com/2026/11/19/data-center-electricity-demand-iea.html). Scenario figures are not forecasts.*

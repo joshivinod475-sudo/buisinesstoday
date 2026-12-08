@@ -19,7 +19,7 @@ The case is one of the sharpest clashes yet between US states and prediction mar
 - Utah users can no longer open new positions but can **close existing ones and withdraw funds**.
 - Utah's Attorney General Derek Brown had filed **14 criminal counts**, 13 of them felonies, against co-founders **Tarek Mansour** and **Luana Lopes Lara**.
 - The charges were dropped on 24 November. The Attorney General's office said they would return if Kalshi does.
-- There was no settlement, according to sources cited by CNN.
+- There was no settlement, according to sources cited by [CNN](https://www.cnn.com/2026/11/24/politics/utah-criminal-charges-kalshi-dropped).
 - A civil lawsuit by Utah, and a separate federal lawsuit by the **[Commodity Futures Trading Commission](https://www.cftc.gov/PressRoom)** against Utah, continue.
 
 ## What happened

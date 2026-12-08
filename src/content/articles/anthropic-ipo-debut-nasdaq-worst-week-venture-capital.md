@@ -15,7 +15,7 @@ The Nasdaq fell 10% over five trading days, its worst week since the start of th
 
 ## Key points
 
-- Anthropic raised a record $93.5 billion in its IPO, CNBC reported, plus about $26 billion from technology companies that bought shares at the offer price.
+- Anthropic raised a record $93.5 billion in its IPO, [CNBC](https://www.cnbc.com/2026/11/20/anthropic-ipo-greenshoe.html) reported, plus about $26 billion from technology companies that bought shares at the offer price.
 - Its first-day gain lifted its market value to about $1.8 trillion. By Friday its fully diluted value was about $1.6 trillion.
 - Only six US companies are worth more: Apple, Microsoft, Alphabet, Nvidia, Amazon and SpaceX.
 - Early investors Menlo Ventures and Lightspeed Venture Partners each held about $25 billion of stock at the IPO price.

@@ -28,7 +28,7 @@ TSMC makes most of the world's most advanced chips, including those designed by 
 
 ## The Nvidia backdrop
 
-Reports differed on whether Huang would join Trump in Arizona. NBC News reported that Trump would attend without him. On Friday, Trump said he did not want Nvidia to lose Huang, but had told Republicans to question him as they saw fit, and that he saw "nothing criminal" in Huang's testimony. Our report on [the key takeaways from Huang's Senate hearing](/tech/jensen-huang-senate-hearing-takeaways-smuggling-megaspeed/) covers what senators asked.
+Reports differed on whether Huang would join Trump in Arizona. [NBC News](https://www.nbcnews.com/politics/trump-administration/live-blog/trump-john-bolton-sentence-congress-huang-nvidia-2026-live-updates-rcna612732) reported that Trump would attend without him. On Friday, Trump said he did not want Nvidia to lose Huang, but had told Republicans to question him as they saw fit, and that he saw "nothing criminal" in Huang's testimony. Our report on [the key takeaways from Huang's Senate hearing](/tech/jensen-huang-senate-hearing-takeaways-smuggling-megaspeed/) covers what senators asked.
 
 ## The Reagan National Defense Forum
 

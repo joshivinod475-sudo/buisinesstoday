@@ -11,7 +11,7 @@ tags: ["IMF", "Kristalina Georgieva", "AI Investment", "Global Economy", "Financ
 
 The head of the [International Monetary Fund](https://www.imf.org/en/News) has warned that the global economy has become dangerously dependent on a single source of growth: spending on artificial intelligence.
 
-The global economy is "standing on one leg", Kristalina Georgieva told CNBC on Monday, 16 November, on the sidelines of the ASEAN summit in the Philippines. "If this leg wobbles, that can lead to financial stability troubles."
+The global economy is "standing on one leg", Kristalina Georgieva told [CNBC](https://www.cnbc.com/2026/11/16/imf-georgieva-warning-ai-circular-financing.html) on Monday, 16 November, on the sidelines of the ASEAN summit in the Philippines. "If this leg wobbles, that can lead to financial stability troubles."
 
 Her remarks came with a new figure. The IMF estimates that so-called circular financing among AI companies has passed $1 trillion, and that about two-thirds of it is funded with debt.
 

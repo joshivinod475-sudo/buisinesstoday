@@ -9,7 +9,7 @@ imageCredit: "Photo: Markus Spiske / Unsplash via Wikimedia Commons (CC0)"
 tags: ["Oracle", "Java", "Cybersecurity", "Patch Management", "Vulnerabilities", "Enterprise IT"]
 ---
 
-Oracle is releasing security updates on Tuesday, 17 November, for 11 vulnerabilities in Java SE, the software platform that runs a large share of the world's business applications, from banking systems to government portals.
+[Oracle](https://www.oracle.com/security-alerts/cspunov2026.html) is releasing security updates on Tuesday, 17 November, for 11 vulnerabilities in Java SE, the software platform that runs a large share of the world's business applications, from banking systems to government portals.
 
 In an advance notice, Oracle said the flaws "may be exploited over a network without requiring credentials". It has not yet published the technical details.
 

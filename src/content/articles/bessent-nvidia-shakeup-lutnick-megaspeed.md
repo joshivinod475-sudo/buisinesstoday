@@ -11,7 +11,7 @@ tags: ["Scott Bessent", "Nvidia", "Howard Lutnick", "Export Controls", "US Treas
 
 The United States Treasury Secretary has called for sweeping change at Nvidia, the world's leading maker of artificial intelligence chips, and has publicly pointed at a fellow cabinet member over the government's handling of the affair.
 
-Scott Bessent told Fox News on Sunday, 15 November, that Nvidia needed a "dramatic shakeup" and that its board should look outside the company for its next chief executive, CNBC reported. Jensen Huang resigned from that post three days earlier.
+Scott Bessent told Fox News on Sunday, 15 November, that Nvidia needed a "dramatic shakeup" and that its board should look outside the company for its next chief executive, [CNBC](https://www.cnbc.com/2026/11/15/bessent-nvidia-ceo-lutnick-megaspeed.html) reported. Jensen Huang resigned from that post three days earlier.
 
 It is rare for a finance minister to tell a private company how to choose its leader. It is rarer still for one to suggest, in public, that another department has been slow to act.
 
@@ -39,7 +39,7 @@ Megaspeed is suspected by US officials of helping to divert Nvidia chips to Chin
 
 The government can restrict trade with a foreign company by placing it on a blacklist kept by the Commerce Department. Bessent said several federal agencies had supported adding Megaspeed for months. "Commerce has the pen," he said.
 
-The news site Axios reported that Bessent confronted Lutnick over the issue in the White House Situation Room. The Commerce Department denied that the confrontation took place. A White House official said President Trump has "complete confidence" in Lutnick.
+The news site [Axios](https://www.axios.com/2026/11/11/bessent-lutnick-megaspeed-nvidia-china-chips) reported that Bessent confronted Lutnick over the issue in the White House Situation Room. The Commerce Department denied that the confrontation took place. A White House official said President Trump has "complete confidence" in Lutnick.
 
 ## The questions about Cantor Fitzgerald
 
@@ -59,7 +59,7 @@ His comparison with banking is revealing. Banks are supervised continuously, and
 
 ## The timing
 
-Bessent and Lutnick are both expected to travel with President Trump to China this week, the news site Semafor reported. Trump is due to meet Xi Jinping in Shenzhen.
+Bessent and Lutnick are both expected to travel with President Trump to China this week, the news site [Semafor](https://www.semafor.com/article/11/15/2026/under-pressure-lutnick-joins-trump-in-china) reported. Trump is due to meet Xi Jinping in Shenzhen.
 
 Bessent said Trump had drawn a firm line against selling China any chip more advanced than Nvidia's H200. Sales of that chip to approved Chinese customers were authorised in December 2025, with the US government taking 25% of the revenue.
 

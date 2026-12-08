@@ -11,7 +11,7 @@ tags: ["United Airlines", "Aviation", "Outage", "Air Travel", "Flight Delays", "
 
 United Airlines held departing flights at airports across the United States for more than 90 minutes on Monday, 16 November, after a failure in its own computer systems.
 
-The airline said the problem was fixed about an hour and 40 minutes after pilots first reported it to air traffic controllers, the Associated Press reported. United said there was "no indication that this was a cybersecurity-related issue".
+The airline said the problem was fixed about an hour and 40 minutes after pilots first reported it to air traffic controllers, the [Associated Press](https://www.wrdw.com/2026/11/16/united-airlines-says-it-has-widespread-system-outage-days-after-nationwide-ground-stop/) reported. United said there was "no indication that this was a cybersecurity-related issue".
 
 It came three days after a fault in the US air traffic control network [halted flights nationwide](/world/us-flights-cancelled-nationwide-ground-stop-recovery/). The two events are not known to be connected.
 

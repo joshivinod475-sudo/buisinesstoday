@@ -11,7 +11,7 @@ tags: ["Data Centres", "US Midterms", "Texas", "AI Infrastructure", "Energy Poli
 
 The Democratic upset in the Texas governor's race, and wins for the party in several other states, could slow the biggest investment boom in modern US history: the construction of data centres for artificial intelligence.
 
-From January, states led by Democrats who support extending or expanding moratoriums on data centre construction will account for 45% of America's planned data centre capacity, according to Goldman Sachs estimates cited by CNN. A quarter of the planned US AI infrastructure build-out is in Texas alone.
+From January, states led by Democrats who support extending or expanding moratoriums on data centre construction will account for 45% of America's planned data centre capacity, according to Goldman Sachs estimates cited by [CNN](https://www.cnn.com/2026/11/05/economy/data-center-texas-election). A quarter of the planned US AI infrastructure build-out is in Texas alone.
 
 ## Key points
 

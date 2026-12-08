@@ -9,7 +9,7 @@ imageCredit: "A dog waiting behind a fence. The image is illustrative. Photo: Wi
 tags: ["Skechers", "BOBS", "Giving Tuesday", "Animal Welfare", "Cause Marketing", "CSR"]
 ---
 
-Skechers is using **Giving Tuesday**, the global day of charitable giving on 1 December, to promote its **BOBS from Skechers** programme, which donates to animal shelters and rescue groups. The footwear company says the programme has given more than **$14 million** to animal welfare causes since 2015.
+[Skechers](https://www.businesswire.com/news/home/20260608108879/en/Skechers-Exceeds-$14-Million-in-Cash-Donations-to-Save-Cats-and-Dogs) is using **Giving Tuesday**, the global day of charitable giving on 1 December, to promote its **BOBS from Skechers** programme, which donates to animal shelters and rescue groups. The footwear company says the programme has given more than **$14 million** to animal welfare causes since 2015.
 
 Here is how the programme works, what the latest figures show and what shoppers should know about cause-linked shopping.
 

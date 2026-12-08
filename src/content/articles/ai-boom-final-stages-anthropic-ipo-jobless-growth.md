@@ -16,18 +16,18 @@ It arrives at an awkward moment. Economists are warning that the stock market's 
 
 ## Update, 18 November: Anthropic expected to price above its range
 
-Anthropic is likely to price its shares above the marketed range of $70 to $78, multiple people told CNBC on Wednesday morning. The research firm New Street Research has issued a "buy" rating with a price target of $105. Trading on Nasdaq is due to begin on Thursday. Nvidia's [better-than-expected quarterly results](/markets/nvidia-q3-earnings-record-revenue-after-huang/) on Tuesday lifted AI stocks ahead of the listing. New US data also showed [productivity grew 3.6% in the third quarter](/economy/us-productivity-q3-2026-ai-boom-workers/) while workers' share of output fell, which fits the "jobless growth" pattern described below.
+Anthropic is likely to price its shares above the marketed range of $70 to $78, multiple people told [CNBC](https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html) on Wednesday morning. The research firm New Street Research has issued a "buy" rating with a price target of $105. Trading on Nasdaq is due to begin on Thursday. Nvidia's [better-than-expected quarterly results](/markets/nvidia-q3-earnings-record-revenue-after-huang/) on Tuesday lifted AI stocks ahead of the listing. New US data also showed [productivity grew 3.6% in the third quarter](/economy/us-productivity-q3-2026-ai-boom-workers/) while workers' share of output fell, which fits the "jobless growth" pattern described below.
 
 ## Key points
 
-- The offering could raise about $64.35 billion at the top of its price range, Fortune reported. That is nearly twice the total raised by every US IPO in the previous quarter.
+- The offering could raise about $64.35 billion at the top of its price range, [Fortune](https://fortune.com/2026/11/10/anthropic-ipo-price-range-ai-stock-sell-off/) reported. That is nearly twice the total raised by every US IPO in the previous quarter.
 - Capital Economics said on Monday that the AI stock boom is in its final stages and called the listing "a key test".
 - US employers added an average of 48,000 jobs a month in the year to September, far fewer than growth of this pace would normally produce.
 - A [Federal Reserve](https://www.federalreserve.gov/newsevents.htm) governor has warned of a "large correction" in share prices if returns on AI fall short.
 
 ## The listing
 
-Bloomberg reported on 12 November that the offering was about six times oversubscribed, meaning investors asked for six times as many shares as are on sale. Nvidia is buying about $10 billion of Anthropic's stock alongside the offering, according to Fortune.
+[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-12/anthropic-s-ipo-is-said-to-be-about-six-times-oversubscribed) reported on 12 November that the offering was about six times oversubscribed, meaning investors asked for six times as many shares as are on sale. Nvidia is buying about $10 billion of Anthropic's stock alongside the offering, according to Fortune.
 
 Reports of the company's overall valuation differ, and we have not been able to reconcile them, so we are not giving a figure here.
 
@@ -35,9 +35,9 @@ Joe Maher, markets economist at Capital Economics, pointed to falling share issu
 
 ## The warnings
 
-**From the Federal Reserve.** Governor Michelle Bowman said in a speech on 10 November that share prices could suffer a "large correction" if AI does not deliver the returns investors expect, Semafor reported. She cited about $800 billion of AI-related debt, as well as liabilities kept off company balance sheets and the circular financing in which AI companies fund each other's purchases. A shock, she said, would slow the building of AI infrastructure and weaken the wider economy.
+**From the Federal Reserve.** Governor Michelle Bowman said in a speech on 10 November that share prices could suffer a "large correction" if AI does not deliver the returns investors expect, [Semafor](https://www.semafor.com/article/11/11/2026/anthropic-ipo-could-lead-to-large-correction-in-markets-fed-official-says) reported. She cited about $800 billion of AI-related debt, as well as liabilities kept off company balance sheets and the circular financing in which AI companies fund each other's purchases. A shock, she said, would slow the building of AI infrastructure and weaken the wider economy.
 
-**From a former regulator.** Gary Gensler, who chaired the [Securities and Exchange Commission](https://www.sec.gov/newsroom) until 2025, told CNN that the boom is a bubble and that he expects prices to fall and the economy to soften before the 2028 presidential election.
+**From a former regulator.** Gary Gensler, who chaired the [Securities and Exchange Commission](https://www.sec.gov/newsroom) until 2025, told [CNN](https://www.cnn.com/2026/11/16/economy/ai-bubble-anthropic-ipo-recession) that the boom is a bubble and that he expects prices to fall and the economy to soften before the 2028 presidential election.
 
 **On the other side.** Calling something a bubble does not mean the technology is worthless. The MIT economist Ricardo Caballero has said he has no doubt AI will be transformative, and that this "does not preclude a financial bubble". Railways and the internet both changed the economy and both ruined many early investors.
 

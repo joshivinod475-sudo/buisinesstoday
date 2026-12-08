@@ -21,7 +21,7 @@ Schumer won the vote, defeating Van Hollen **38–12** in the secret ballot on 1
 ## Key points
 
 - The vote is a **secret ballot** among Democratic senators and incoming senators, including the independents who caucus with them.
-- To win, a candidate needs a majority of the caucus. If every eligible member votes, that means about **28 votes**, according to CBS News.
+- To win, a candidate needs a majority of the caucus. If every eligible member votes, that means about **28 votes**, according to [CBS News](https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/).
 - Public commitments favour Schumer. CBS News counted about **17 senators** backing him and **7** backing Van Hollen before the vote, with many others undeclared.
 - Democrats hold at least **54 seats** in the next Senate, their largest margin since the Obama years, according to reports.
 - Separately, Brian Schatz of Hawaii is reported to have secured the votes to succeed the retiring Dick Durbin as **party whip**, the No. 2 post.

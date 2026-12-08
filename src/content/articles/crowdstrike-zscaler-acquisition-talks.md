@@ -10,7 +10,7 @@ imageCredit: "An office server room. The image is illustrative. Photo: Carl Lend
 tags: ["CrowdStrike", "Zscaler", "Cybersecurity", "Mergers and Acquisitions", "Tech Stocks", "Palo Alto Networks"]
 ---
 
-CrowdStrike is in talks to buy Zscaler, Bloomberg reported on Friday, citing people familiar with the matter. Zscaler shares jumped 18% in extended trading after the report, while CrowdStrike shares fell more than 8%.
+CrowdStrike is in talks to buy [Zscaler](https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803d8k.htm), [Bloomberg](https://www.bloomberg.com/news/articles/2026-11-20/crowdstrike-is-in-talks-to-buy-cybersecurity-firm-zscaler) reported on Friday, citing people familiar with the matter. Zscaler shares jumped 18% in extended trading after the report, while CrowdStrike shares fell more than 8%.
 
 CrowdStrike declined to comment. Zscaler did not immediately respond to a request for comment from CNBC. Talks are ongoing, and there is no guarantee a deal will be reached.
 

@@ -11,7 +11,7 @@ tags: ["Commercial Real Estate", "Interest Rates", "Treasury Yields", "Property 
 
 US commercial real estate activity dropped 14% in October from September, according to an index from data platform LightBox. Higher interest rates have stopped many deals in their tracks, as buyers, sellers and lenders wait for clarity on where rates are going.
 
-"The wheels of progress just completely stop," said Manus Clancy, head of data strategy at LightBox, in comments to CNBC.
+"The wheels of progress just completely stop," said Manus Clancy, head of data strategy at LightBox, in comments to [CNBC](https://www.cnbc.com/2026/11/24/commercial-real-estate-activity-falls-14percent-in-october.html).
 
 ## Key points
 

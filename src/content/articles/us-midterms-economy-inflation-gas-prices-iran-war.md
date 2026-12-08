@@ -11,7 +11,7 @@ tags: ["US Midterms", "Inflation", "Petrol Prices", "Iran War", "US Economy", "R
 
 By many measures, the US economy is in good shape. Unemployment is low enough for economists to call it full employment. Consumer spending has held up. AI investment is driving what is projected to be the largest spending boom in modern US history.
 
-Yet in the 3 November midterm elections, voters turned sharply against President Donald Trump's Republicans, two years after electing them to fix the economy. The explanation, according to an analysis by CNN, comes down to prices, and above all to the cost of fuel after the US went to war with Iran.
+Yet in the 3 November midterm elections, voters turned sharply against President Donald Trump's Republicans, two years after electing them to fix the economy. The explanation, according to an analysis by [CNN](https://www.cnn.com/2026/11/04/economy/economy-inflation-midterms-trump-democrats-republicans), comes down to prices, and above all to the cost of fuel after the US went to war with Iran.
 
 ## Key points
 

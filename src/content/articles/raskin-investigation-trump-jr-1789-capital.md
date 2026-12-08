@@ -9,7 +9,7 @@ imageCredit: "Palm Beach, Florida, where 1789 Capital is based. Photo: Andyxox /
 tags: ["Donald Trump Jr.", "1789 Capital", "Venture Capital", "Congressional Investigation", "Polymarket", "Conflict of Interest"]
 ---
 
-A senior House Democrat has broadened his investigation into 1789 Capital, the venture capital firm where Donald Trump Jr. is a partner. Representative Jamie Raskin sent letters on Monday evening to four companies the firm invested in, demanding records of their dealings with it, the Associated Press reported.
+A senior House Democrat has broadened his investigation into 1789 Capital, the venture capital firm where Donald Trump Jr. is a partner. Representative Jamie Raskin sent letters on Monday evening to four companies the firm invested in, demanding records of their dealings with it, the [Associated Press](https://www.kctv5.com/2026/11/24/house-democrat-expands-investigation-into-donald-trump-jrs-investment-firm/) reported.
 
 Raskin is investigating whether the president's eldest son used inside information to anticipate or influence government actions that benefited those companies and his own finances. Trump Jr. and 1789 Capital deny any wrongdoing.
 
